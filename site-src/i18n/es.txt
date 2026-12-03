@@ -9,8 +9,6 @@ interposer PS5, interposer HDMI PS5 Slim, chip HDMI PS5, reparación HDMI PS5, R
 Interposer PS5: cambia el chip HDMI de R$ 1.700 por uno de R$ 80
 @@ 29315f800a
 Interposer flex transparente, con el regulador de 1,8 V ya soldado y sin cables en la placa. El programa para convertir la NOR es gratis.
-@@ a89fc4c1e7
-Programa gratuito que lee, graba y convierte la NOR de placas PS5 Slim para cambiar el chip HDMI Realtek RTD2175P por el Nuvoton/Panasonic MN864739, con el lector CH341A.
 @@ fa2c391cf3
 ¿Qué es una interposer de PS5?
 @@ 9d7c0562eb
@@ -25,8 +23,6 @@ Revisa la marca del chip entre la APU y el conector HDMI: debe decir RTD2175P. N
 La pieza y el programa se hicieron para placas de PS5 Slim que usan el chip HDMI Realtek RTD2175P.
 @@ bf049ef494
 ¿Hay que modificar la NOR después de cambiar el chip?
-@@ 9236e9a1ff
-Sí. La placa que sale de fábrica con Realtek solo se comunica con el Realtek. PS5 HDMI Tool modifica la NOR con el lector CH341A para que la consola reconozca el Nuvoton o el Panasonic.
 @@ c472313867
 ¿Sirven los chips Nuvoton y Panasonic?
 @@ 45248aacd5
@@ -34,7 +30,7 @@ Sí. Los dos son el mismo MN864739, vendido con las dos marcas en el mercado de 
 @@ 3642a96c78
 ¿Cuánto cuesta el chip HDMI del PS5?
 @@ 4b72df7e80
-Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. El precio de la interposer está en nuestras tiendas de Mercado Livre y Shopee (Brasil).
+Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. Fuera de Brasil, vendemos la interposer directo por WhatsApp, con pedido mínimo de 50 piezas.
 @@ 90fe8946d3
 ¿Hay que soldar cables en la placa?
 @@ d1eb635ee3
@@ -49,8 +45,6 @@ Lector CH341A, estación de aire caliente, cautín de precisión, flux, pasta pa
 No lo recomendamos. El servicio es para técnicos con experiencia en microsoldadura y grabación de NOR. Hecho sin preparación, puede causar la pérdida total de la placa madre.
 @@ 1289ab15b8
 El PS5 quedó sin video después del cambio. ¿Qué revisar?
-@@ cdc4dca78b
-Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se queda en la pantalla azul de verificación, confirma que el programa mostró el checksum de la conversión como resuelto.
 @@ 9c17140691
 PS5 HDMI Tool
 @@ cec5a35096
@@ -77,8 +71,6 @@ Programa gratis
 Gratis, sin instalar nada
 @@ be152ae03a
 Convierte la NOR con PS5 HDMI Tool
-@@ 9de0aad3eb
-Lee, respalda y convierte la NOR del PS5 Slim con el lector CH341A.
 @@ 3101bec4ba
 Descargar para Windows
 @@ 660b370646
@@ -157,10 +149,6 @@ El PMIC del Realtek, el cuadradito al lado del chip, entrega 3,3 V y 0,9 V. El N
 Interposer con el regulador de 1,8 V U1 soldado en la esquina
 @@ 494a8808c0
 PS5 HDMI Tool convierte la NOR
-@@ d578259f0a
-La placa solo se comunica con el chip que indica la NOR. El programa, gratis, modifica la NOR con el lector CH341A para que el PS5 reconozca el chip nuevo. Graba, enciende y el video vuelve.
-@@ a359821a9e
-Pantalla de PS5 HDMI Tool con la opción de grabar la NOR configurada para Nuvoton
 @@ 2dc4f25046
 La pieza
 @@ a0beacd1f3
@@ -265,28 +253,8 @@ No hace falta
 El programa
 @@ 226bcff6e0
 PS5 HDMI Tool: la NOR convertida gratis
-@@ e2fd2dfc8c
-La interposer resuelve la parte física. La parte de la NOR la hace nuestro programa, gratuito y de código abierto, hecho para el banco de trabajo.
-@@ e455b4c53f
-Pantalla de PS5 HDMI Tool: detectar el lector CH341A, leer la NOR, aplicar el parche para Nuvoton y grabar la NOR
-@@ 98b75dc4f8
-<b>Lee y verifica.</b> Lee la NOR dos veces, compara byte a byte y solo guarda el respaldo si coincide.
-@@ 3c31e197eb
-<b>Convierte en los dos sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, con vista previa antes de grabar.
-@@ 02a552e352
-<b>Graba con confirmación.</b> Verifica, borra, graba y comprueba, con el progreso en pantalla.
-@@ 10ebb3e76a
-<b>Analiza archivos .bin.</b> Muestra el chip HDMI, la MAC y los datos de la placa, incluso sin placa conectada.
-@@ 869931b5e6
-<b>Además incluye</b> lector UART, prueba de control e interfaz en portugués, inglés y español.
-@@ a3d9f7b05d
-<b>Un solo archivo.</b> Solo hay que abrirlo en Windows. Si falta el driver del CH341A, el programa avisa y lo instala.
 @@ d653750222
 <svg class="i"><use href="#i-down"/></svg>Descargar el programa (.exe)
-@@ fcab6fa86f
-Ver el código en GitHub
-@@ 2ef811700f
-<b>Antes de grabar la placa de un cliente:</b> revisa en el registro si el checksum de la conversión salió como resuelto. Si el programa avisa que no se resolvió, úsalo solo en una placa de banco.
 @@ 44ed32420d
 Cómo instalar la interposer en el PS5 Slim
 @@ 7a3ae9fc76
@@ -297,8 +265,6 @@ Respaldo de la NOR
 Con el CH341A, lee la NOR antes de acercar el cautín.
 @@ 8c06a522f7
 Genera la conversión
-@@ 5649d26b12
-En el programa, elige nuvoton y aplica el parche para generar el archivo. Todavía no grabes.
 @@ 0efe32709c
 Retira el RTD2175P
 @@ dbc7231c8b
@@ -313,8 +279,6 @@ Suelda el MN864739
 En la cara de arriba, respetando la flecha de la serigrafía.
 @@ e1a4864486
 Inspecciona
-@@ 2c5b8bf79e
-Lupa o microscopio y multímetro, antes de energizar.
 @@ a6afc743d2
 Graba y prueba
 @@ 2bf20405f8
@@ -346,7 +310,7 @@ Pasta para soldar de 183 grados
 @@ b90c366841
 <b>Para técnicos.</b> Exige experiencia en microsoldadura SMD/QFN y en grabación de NOR SPI. Hecho sin preparación, puede causar la pérdida total de la placa madre, y la modificación anula la garantía de fábrica de la consola.
 @@ 26fc7f0336
-La pieza en las tiendas, el programa gratis
+La pieza directo con nosotros, el programa gratis
 @@ 37548945be
 Mira el precio <small>en las tiendas</small>
 @@ de8a60ab38
@@ -367,10 +331,6 @@ Venta en Mercado Livre y Shopee (Brasil).
 Gratis
 @@ 425c704b68
 Sin registro y sin instalación.
-@@ 437bd4cae8
-<svg class="i"><use href="#i-check"/></svg>Lectura, respaldo, conversión y grabación de la NOR
-@@ f5374adc9e
-<svg class="i"><use href="#i-check"/></svg>Funciona con el lector CH341A, en Windows
 @@ 7a609d8ab5
 <svg class="i"><use href="#i-check"/></svg>Avisa cuando sale una versión nueva
 @@ 624468d03b
@@ -413,8 +373,6 @@ Instagram de Tech MeoW
 YouTube de Tech MeoW
 @@ 3ef23e0114
 WhatsApp para alianzas
-@@ 9873e9a96e
-Código en GitHub
 @@ a40c2e3964
 WhatsApp: <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">+55 21 96654-7296</a><br>Instagram: <a href="https://www.instagram.com/tech_meow.oficial" target="_blank" rel="noopener">@tech_meow.oficial</a>
 @@ a5691165f7
@@ -551,22 +509,8 @@ Procedimiento
 Los pasos alternan software y soldadura. Sigue el orden: grabar la NOR en el momento equivocado es la causa más común de pantalla azul sin video después de la conversión. Los botones aparecen con los nombres que muestra el programa en español.
 @@ e9fcd9527e
 1. Respaldo de la NOR, antes que nada
-@@ abe0f9c416
-Conecta el CH341A a la NOR, todavía con el RTD2175P original, y abre PS5 HDMI Tool en la pestaña <strong>Lector CH341A</strong>.
-@@ 4ed6148f74
-Haz clic en <strong>1. Detectar lector CH341A</strong> y después en <strong>2. Leer NOR</strong>. El programa lee dos veces, compara y guarda <code>DUMP1.bin</code> y <code>DUMP2.bin</code>.
-@@ e21b2afa90
-Si la lectura no coincide, el programa avisa y no guarda nada: rehaz el contacto del lector antes de seguir.
 @@ 3d16e66aee
 2. Genera la conversión, todavía sin soldar
-@@ 77ba9f1a65
-En <strong>3. Aplicar parche (chip HDMI)</strong>, elige <strong>nuvoton</strong> y haz clic en <strong>Aplicar parche</strong>. Ese botón solo prepara el archivo: todavía no graba nada en la placa.
-@@ 43519d173f
-El programa guarda <code>REALTEK_FOR_NUVOTON.bin</code> junto al respaldo. Ese es el archivo que grabas después del cambio físico.
-@@ f5d5a6efdc
-Revisa en el registro si el checksum salió como resuelto. Si salió como no resuelto, detente y <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">habla con nosotros</a> antes de seguir con una placa de cliente.
-@@ c51a7863f0
-Todavía no hagas clic en Grabar en la NOR.
 @@ dfc27be885
 3. Retira el RTD2175P
 @@ 7fcf7d3296
@@ -613,18 +557,12 @@ Prueba continuidad y cortos con el multímetro entre pistas vecinas y contra tie
 7. Graba la NOR convertida y prueba
 @@ ff84bbf73c
 Conecta de nuevo el CH341A a la NOR.
-@@ 49824e7fa0
-En el programa, usa <strong>Cargar archivo .bin para grabar...</strong> y selecciona el <code>REALTEK_FOR_NUVOTON.bin</code> del paso 2. Ese es el archivo correcto, no un respaldo antiguo.
-@@ 76b936270c
-Confirma la grabación (el programa pide doble confirmación y que escribas la palabra <code>GRAVAR</code>, igual en todos los idiomas) y espera las 4 etapas: verificar, borrar, grabar y comprobar.
 @@ d8a7dc858f
 Enciende la placa y prueba la salida HDMI.
 @@ 81887ef854
 Problemas comunes
 @@ c213a303af
 <strong>Sin video, pero la consola enciende normal:</strong> sospecha primero de la soldadura (pin frío, puente o chip desplazado) antes de volver a tocar la NOR.
-@@ 914f6f1bd7
-<strong>Se queda en la pantalla azul de verificación:</strong> confirma que el checksum de la conversión salió como resuelto para la revisión de Wi-Fi de esta placa.
 @@ f882644d53
 <strong>El CH341A no detecta la NOR después de soldar:</strong> busca un corto o soldadura fría en los pads de la interposer antes de sospechar del programador. Residuos de flux ahí pueden afectar otras líneas de la placa.
 @@ 20e22c4f32
@@ -745,3 +683,133 @@ Mapa de puntos de la interposer (PDF)
 Documentación con algunos puntos de prueba de la placa, sin y con la interposer, el código de colores, el layout de la interposer y el esquema del regulador de 1,8 V. Hay más puntos: el diagrama completo estará disponible pronto.
 @@ ba8ea9730b
 Descargar el mapa de puntos (PDF, 13 MB)
+@@ f91e02daa5
+Programa gratuito y portátil para Windows que convierte el archivo de la NOR de placas PS5 Slim para cambiar el chip HDMI Realtek RTD2175P por el Nuvoton/Panasonic MN864739.
+@@ f3f43a2ec0
+El PS5 enciende, pasa a la luz blanca y no da imagen. ¿Puede ser el Realtek?
+@@ 423a438129
+Puede ser. El PS5 enciende, prende la luz azul, pasa a la luz blanca y no da imagen; el técnico cambia el conector HDMI y sigue sin imagen. Si la placa tiene el chip HDMI Realtek RTD2175P, este es el síntoma clásico de que puede ser el principal causante de la falla. La solución es quitar el Realtek y aplicar la Interposer Tech MeoW con un chip Nuvoton o Panasonic.
+@@ 2d9491acb7
+Sí. La placa que sale de fábrica con Realtek solo funciona con el Realtek. Lee la NOR con tu programador y convierte el archivo en PS5 HDMI Tool para que la consola reconozca el Nuvoton o el Panasonic.
+@@ 6d92719294
+Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se traba en la pantalla azul de verificación, revisa que hayas grabado el archivo convertido, con _NUVOTON o _PANASONIC en el nombre, y no el respaldo original.
+@@ 8150130605
+Mapa de puntos
+@@ a5c60be958
+Lee la NOR con tu programador, convierte el archivo aquí y grábalo de vuelta.
+@@ 2123dd79f1
+<svg class="i"><use href="#i-cart"/></svg>Comprar directo por WhatsApp
+@@ 273163b29d
+Compra directa con Tech MeoW: pedido mínimo de 50 piezas.
+@@ e54571275f
+Síntoma clásico
+@@ 92e28a854c
+¿El PS5 enciende, pasa a la luz blanca y no da imagen?
+@@ f6343ffa78
+El PS5 enciende, prende la luz azul, pasa a la luz blanca, pero no da imagen. El técnico cambia el conector HDMI y, aun así, sigue sin imagen.
+@@ 8b3c07da2c
+Enciende con la luz azul
+@@ 5d1b4df47e
+Pasa a la luz blanca
+@@ 3238c44628
+No da imagen
+@@ 77356e6fe6
+Cambió el conector HDMI y nada
+@@ a9bf21da33
+Si la placa tiene el chip HDMI <b>Realtek RTD2175P</b>, este es el síntoma clásico de que puede ser el principal causante de la falla. La solución es quitar el Realtek y aplicar la <b>Interposer Tech MeoW</b> con un chip <b>Nuvoton</b> o <b>Panasonic</b>.
+@@ bc03c58506
+Ver cómo funciona el cambio
+@@ 9a0a941468
+La placa solo funciona con el chip que indica la NOR. Lee la NOR con tu programador y convierte el archivo en el programa, gratis, para que el PS5 reconozca el chip nuevo. Grábala, enciende y vuelve la imagen.
+@@ 8ae91d9346
+Pantalla de PS5 HDMI Tool con una NOR de PS5 abierta, lista para convertir a Nuvoton o Panasonic
+@@ c13c73f85a
+Mapa de puntos · PDF gratis
+@@ c4d2bb1a7e
+Todos los puntos para medir, antes y después de la interposer
+@@ cb038c2468
+Antes de tocar la NOR, comprueba que todos los puntos de la interposer tengan continuidad, según el esquema. El mapa tiene 10 páginas, con fotos en alta resolución y el código de colores de cada señal.
+@@ cafe4ace07
+Portada del mapa de puntos de la Interposer Tech MeoW
+@@ eaf0645f64
+Página del código de colores de las señales del chip HDMI
+@@ 148810d9b8
+Página con el zoom de los pines del MN864739 en la interposer
+@@ b6a0bea62e
+Página del regulador de 1,8 V de la interposer
+@@ 9776cacae0
+<b>Las señales explicadas.</b> Alimentación, clock, datos, I2C, reset y avisos, con qué medir en el banco.
+@@ 0e471a894e
+<b>Código de colores.</b> Cada señal con su color, igual en las fotos de las dos placas.
+@@ abe4c525b4
+<b>Placa sin y con la interposer.</b> Los puntos de prueba en las fotos, con zoom en los pads del Realtek y en los pines del MN864739.
+@@ 6c82bd57bb
+<b>Diseño de la interposer.</b> Las pistas de las dos caras de la pieza.
+@@ ad69d667cc
+<b>Regulador de 1,8 V.</b> Cómo la interposer genera la tensión del MN864739 y qué medir en cada pin.
+@@ d228bfc1b6
+<svg class="i"><use href="#i-down"/></svg>Abrir el mapa de puntos (PDF)
+@@ 19700a04e6
+En portugués, inglés, español y ruso. El programa también abre el mapa con el botón "Mapa de puntos".
+@@ 4ab85880c0
+La interposer resuelve la parte física. La parte de la NOR es con nuestro programa, gratuito y portátil, hecho para el banco de trabajo.
+@@ 2921013740
+Pantalla de PS5 HDMI Tool: NOR de PS5 confirmada, datos de la placa y los botones para convertir a Nuvoton, Panasonic o Realtek
+@@ b4c477ebbb
+<b>Revisa el archivo.</b> Tamaño, firma y los dos checksums de la NOR, con el chip HDMI, el modelo, los números de serie y la MAC en pantalla.
+@@ 2e2501079d
+<b>Convierte en los dos sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, sin tocar los datos de la consola. El archivo original nunca se modifica.
+@@ 7ac9c09200
+<b>Funciona con tu programador.</b> Lee la NOR con el CH341A y su programa, conviértela aquí y grábala de vuelta.
+@@ cf358b46a7
+<b>Mapa de puntos en el programa.</b> Un botón abre el PDF de la interposer para comprobar la continuidad antes de tocar la NOR.
+@@ 243efde967
+<b>En cuatro idiomas.</b> Portugués, inglés, español y ruso.
+@@ 7d79bd1ed2
+<b>Un solo archivo.</b> Solo descargar y abrir en Windows, sin instalar. Avisa cuando sale una versión nueva.
+@@ c00d4b2057
+Ver en GitHub
+@@ dbcb545726
+<b>Antes de grabar en la placa de un cliente:</b> guarda la lectura original de la NOR. Si la consola quedó sin imagen con una versión anterior a la 1.1.0, convierte de nuevo a partir de esa lectura original.
+@@ 6db11e7de3
+Abre la lectura en el programa y conviértela a Nuvoton o Panasonic. Todavía no grabes.
+@@ 309c09312d
+Lupa o microscopio y multímetro: comprueba la continuidad con el mapa de puntos antes de energizar.
+@@ 6f3d59e514
+Compra directa <small>por WhatsApp</small>
+@@ 7ed0b1876d
+Vendemos directo desde Tech MeoW, con pedido mínimo de 50 piezas.
+@@ 1f71b81f93
+<svg class="i"><use href="#i-check"/></svg>Pedido mínimo de 50 piezas
+@@ e1b93bd20b
+<svg class="i"><use href="#i-cart"/></svg>Escríbenos por WhatsApp
+@@ 6983040aff
+<svg class="i"><use href="#i-check"/></svg>Conversión de la NOR en los dos sentidos
+@@ 9bec609d7f
+<svg class="i"><use href="#i-check"/></svg>Portátil, para Windows: solo abrir
+@@ 5a074ea4ca
+PS5 HDMI Tool en GitHub
+@@ f008f440ad
+Comprar por WhatsApp
+@@ 19ad60c825
+¡Hola! Vengo de la página de PS5 HDMI Tool y quiero comprar la interposer directo con ustedes (pedido mínimo de 50 piezas).
+@@ fa026e0522
+Conecta el CH341A a la NOR, todavía con el RTD2175P original, y lee la NOR con el programa de tu programador.
+@@ 9a07665cf2
+Lee dos veces y compara los dos archivos. Guarda la lectura como respaldo original de la consola.
+@@ 0742c367cf
+Si las dos lecturas no coinciden, rehaz el contacto del lector antes de seguir.
+@@ 3b7abb6101
+Abre la lectura en PS5 HDMI Tool. Revisa que muestre <strong>NOR de PS5 confirmada</strong>, el chip actual <strong>Realtek RTD2175P</strong> y el checksum <strong>íntegro</strong>, y que los datos coincidan con la etiqueta de la consola.
+@@ 57c7a95f0b
+Haz clic en <strong>Nuvoton</strong> o <strong>Panasonic</strong>. El programa guarda el archivo convertido junto al original, con el chip en el nombre, por ejemplo <code>PS5 Slim_NUVOTON.bin</code>. Ese es el archivo que grabas después del cambio físico. El original no cambia.
+@@ 7a1f5d0154
+Todavía no grabes la NOR.
+@@ 5c8919db58
+Comprueba la continuidad de todos los puntos de la interposer con el <a href="../pdf/mapa-de-pontos-interposer-pt.pdf" target="_blank" rel="noopener">mapa de puntos (PDF)</a>.
+@@ 00fac192bc
+En el programa de tu programador, graba el archivo convertido en el paso 2, por ejemplo <code>PS5 Slim_NUVOTON.bin</code>. Ese es el archivo correcto, no el respaldo original.
+@@ 2588b6f593
+Borra, graba y verifica la grabación en el programa del programador.
+@@ fc4720d9a4
+<strong>Se traba en la pantalla azul de verificación:</strong> revisa que hayas grabado el archivo convertido, con <code>_NUVOTON</code> o <code>_PANASONIC</code> en el nombre, y no el respaldo original. Si la conversión se hizo con una versión anterior a la 1.1.0, convierte de nuevo a partir del respaldo original.

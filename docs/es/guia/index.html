@@ -184,17 +184,16 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 
   <h3>1. Respaldo de la NOR, antes que nada</h3>
   <ol>
-    <li>Conecta el CH341A a la NOR, todavía con el RTD2175P original, y abre PS5 HDMI Tool en la pestaña <strong>Lector CH341A</strong>.</li>
-    <li>Haz clic en <strong>1. Detectar lector CH341A</strong> y después en <strong>2. Leer NOR</strong>. El programa lee dos veces, compara y guarda <code>DUMP1.bin</code> y <code>DUMP2.bin</code>.</li>
-    <li>Si la lectura no coincide, el programa avisa y no guarda nada: rehaz el contacto del lector antes de seguir.</li>
+    <li>Conecta el CH341A a la NOR, todavía con el RTD2175P original, y lee la NOR con el programa de tu programador.</li>
+    <li>Lee dos veces y compara los dos archivos. Guarda la lectura como respaldo original de la consola.</li>
+    <li>Si las dos lecturas no coinciden, rehaz el contacto del lector antes de seguir.</li>
   </ol>
 
   <h3>2. Genera la conversión, todavía sin soldar</h3>
   <ol>
-    <li>En <strong>3. Aplicar parche (chip HDMI)</strong>, elige <strong>nuvoton</strong> y haz clic en <strong>Aplicar parche</strong>. Ese botón solo prepara el archivo: todavía no graba nada en la placa.</li>
-    <li>El programa guarda <code>REALTEK_FOR_NUVOTON.bin</code> junto al respaldo. Ese es el archivo que grabas después del cambio físico.</li>
-    <li>Revisa en el registro si el checksum salió como resuelto. Si salió como no resuelto, detente y <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">habla con nosotros</a> antes de seguir con una placa de cliente.</li>
-    <li><strong>Todavía no hagas clic en Grabar en la NOR.</strong></li>
+    <li>Abre la lectura en PS5 HDMI Tool. Revisa que muestre <strong>NOR de PS5 confirmada</strong>, el chip actual <strong>Realtek RTD2175P</strong> y el checksum <strong>íntegro</strong>, y que los datos coincidan con la etiqueta de la consola.</li>
+    <li>Haz clic en <strong>Nuvoton</strong> o <strong>Panasonic</strong>. El programa guarda el archivo convertido junto al original, con el chip en el nombre, por ejemplo <code>PS5 Slim_NUVOTON.bin</code>. Ese es el archivo que grabas después del cambio físico. El original no cambia.</li>
+    <li><strong>Todavía no grabes la NOR.</strong></li>
   </ol>
 
   <h3>3. Retira el RTD2175P</h3>
@@ -228,20 +227,21 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   <ul>
     <li>Revisa las dos capas de soldadura con aumento: placa con interposer e interposer con MN864739.</li>
     <li>Prueba continuidad y cortos con el multímetro entre pistas vecinas y contra tierra.</li>
+    <li>Comprueba la continuidad de todos los puntos de la interposer con el <a href="../../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener">mapa de puntos (PDF)</a>.</li>
   </ul>
 
   <h3>7. Graba la NOR convertida y prueba</h3>
   <ol>
     <li>Conecta de nuevo el CH341A a la NOR.</li>
-    <li>En el programa, usa <strong>Cargar archivo .bin para grabar...</strong> y selecciona el <code>REALTEK_FOR_NUVOTON.bin</code> del paso 2. Ese es el archivo correcto, no un respaldo antiguo.</li>
-    <li>Confirma la grabación (el programa pide doble confirmación y que escribas la palabra <code>GRAVAR</code>, igual en todos los idiomas) y espera las 4 etapas: verificar, borrar, grabar y comprobar.</li>
+    <li>En el programa de tu programador, graba el archivo convertido en el paso 2, por ejemplo <code>PS5 Slim_NUVOTON.bin</code>. Ese es el archivo correcto, no el respaldo original.</li>
+    <li>Borra, graba y verifica la grabación en el programa del programador.</li>
     <li>Enciende la placa y prueba la salida HDMI.</li>
   </ol>
 
   <h2>Problemas comunes</h2>
   <ul>
     <li><strong>Sin video, pero la consola enciende normal:</strong> sospecha primero de la soldadura (pin frío, puente o chip desplazado) antes de volver a tocar la NOR.</li>
-    <li><strong>Se queda en la pantalla azul de verificación:</strong> confirma que el checksum de la conversión salió como resuelto para la revisión de Wi-Fi de esta placa.</li>
+    <li><strong>Se traba en la pantalla azul de verificación:</strong> revisa que hayas grabado el archivo convertido, con <code>_NUVOTON</code> o <code>_PANASONIC</code> en el nombre, y no el respaldo original. Si la conversión se hizo con una versión anterior a la 1.1.0, convierte de nuevo a partir del respaldo original.</li>
     <li><strong>El CH341A no detecta la NOR después de soldar:</strong> busca un corto o soldadura fría en los pads de la interposer antes de sospechar del programador. Residuos de flux ahí pueden afectar otras líneas de la placa.</li>
   </ul>
 

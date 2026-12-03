@@ -52,10 +52,10 @@
     {
       "@type": "SoftwareApplication",
       "name": "PS5 HDMI Tool",
-      "description": "Бесплатная программа, которая читает, записывает и конвертирует NOR плат PS5 Slim, чтобы заменить HDMI-чип Realtek RTD2175P на Nuvoton/Panasonic MN864739, с программатором CH341A.",
+      "description": "Бесплатная портативная программа для Windows, которая конвертирует файл NOR плат PS5 Slim, чтобы заменить HDMI-чип Realtek RTD2175P на Nuvoton/Panasonic MN864739.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows",
-      "softwareVersion": "1.0.20",
+      "softwareVersion": "1.1.0",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -69,16 +69,25 @@
         "name": "Jefferson Honorio"
       },
       "downloadUrl": "https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest",
-      "image": "https://techmeow.app/ps5-hdmi-tool/img/ps5-hdmi-tool-tela-do-programa-en.webp",
+      "image": "https://techmeow.app/ps5-hdmi-tool/img/ps5-hdmi-tool-tela-do-programa-ru.webp",
       "inLanguage": [
         "pt-BR",
         "en",
-        "es"
+        "es",
+        "ru"
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PS5 включается, переходит на белый индикатор, но изображения нет. Может, виноват Realtek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Может. PS5 включается, загорается синий индикатор, потом белый, но изображения нет; техник меняет HDMI-разъём, а изображения всё равно нет. Если на плате стоит HDMI-чип Realtek RTD2175P, это классический признак того, что главная причина неисправности может быть в нём. Решение: снять Realtek и установить Interposer Tech MeoW с чипом Nuvoton или Panasonic."
+          }
+        },
         {
           "@type": "Question",
           "name": "Что такое интерпозер для PS5?",
@@ -108,7 +117,7 @@
           "name": "Нужно ли менять NOR после замены чипа?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Да. Плата, которая с завода идёт с Realtek, работает только с Realtek. PS5 HDMI Tool изменяет NOR через программатор CH341A, чтобы консоль распознала Nuvoton или Panasonic."
+            "text": "Да. Плата, которая с завода идёт с Realtek, работает только с Realtek. Прочитайте NOR своим программатором и конвертируйте файл в PS5 HDMI Tool, чтобы консоль распознала Nuvoton или Panasonic."
           }
         },
         {
@@ -124,7 +133,7 @@
           "name": "Сколько стоит HDMI-чип PS5?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Для ориентира: в Бразилии Realtek RTD2175P стоит около 1 700 R$ только за деталь, а MN864739 — в среднем около 80 R$. Цены меняются вместе с рынком. Цена интерпозера указана в наших магазинах на Mercado Livre и Shopee (Бразилия)."
+            "text": "Для ориентира: в Бразилии Realtek RTD2175P стоит около 1 700 R$ только за деталь, а MN864739 — в среднем около 80 R$. Цены меняются вместе с рынком. За пределами Бразилии мы продаём интерпозер напрямую через WhatsApp, минимальный заказ 50 штук."
           }
         },
         {
@@ -156,7 +165,7 @@
           "name": "После замены PS5 осталась без изображения. Что проверить?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Если консоль включается нормально, сначала подозревайте пайку: непропай, перемычку припоя или смещённый чип. Если она зависает на синем экране проверки, убедитесь, что программа показала контрольную сумму конвертации как исправленную (resolved)."
+            "text": "Если консоль включается нормально, сначала проверьте пайку: холодный контакт, перемычку или сдвинутый чип. Если зависает на синем экране проверки, убедитесь, что записали конвертированный файл с _NUVOTON или _PANASONIC в имени, а не исходную резервную копию."
           }
         }
       ]
@@ -222,7 +231,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 <canvas id="fxBg" aria-hidden="true"></canvas>
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="../img/icon-192.png" width="38" height="38" alt=""><span>PS5 HDMI Tool</span></a>
-  <nav class="links" aria-label="Разделы"><a href="#interposer">Интерпозер</a><a href="#como-funciona">Как это работает</a><a href="#programa">Программа</a><a href="#instalacao">Установка</a><a href="#comprar">Купить</a><a href="#faq">Вопросы</a></nav>
+  <nav class="links" aria-label="Разделы"><a href="#interposer">Интерпозер</a><a href="#como-funciona">Как это работает</a><a href="#mapa">Карта точек</a><a href="#programa">Программа</a><a href="#instalacao">Установка</a><a href="#comprar">Купить</a><a href="#faq">Вопросы</a></nav>
   <!--i18n:menu--><div class="i18n-menu" data-i18n-menu><button type="button" class="i18n-btn" aria-haspopup="true" aria-expanded="false" aria-label="Язык: Русский" title="Язык"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9s1.3-6.2 3.9-9z"/></svg><span>RU</span></button><ul class="i18n-lista" hidden><li><a href="../" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><b>PT</b>Português</a></li><li><a href="../en/" hreflang="en" lang="en" data-lang="en"><b>EN</b>English</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><b>ES</b>Español</a></li><li><a href="./" hreflang="ru" lang="ru" data-lang="ru" aria-current="true"><b>RU</b>Русский</a></li></ul></div><!--/i18n:menu-->
   <button class="iconbtn" id="themeBtn" aria-label="Переключить светлую и тёмную тему" title="Переключить светлую и тёмную тему">
     <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -237,7 +246,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 <main class="wrap">
   <section class="webcta" aria-label="Бесплатная программа">
     <div class="selo" aria-hidden="true"><img src="../img/logo-gato-tech-meow.webp" width="487" height="504" alt=""></div>
-    <div><span class="kick">Бесплатно, ничего не нужно устанавливать</span><strong class="webtit">Конвертируйте NOR с PS5 HDMI Tool</strong><p>Читает, сохраняет резервную копию и конвертирует NOR PS5 Slim через программатор CH341A.</p></div>
+    <div><span class="kick">Бесплатно, ничего не нужно устанавливать</span><strong class="webtit">Конвертируйте NOR с PS5 HDMI Tool</strong><p>Прочитайте NOR своим программатором, конвертируйте файл здесь и запишите обратно.</p></div>
     <a class="b p magnetic" style="min-height:56px;font-size:17px;padding-inline:26px" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><svg class="i"><use href="#i-down"/></svg><span>Скачать для Windows</span></a>
   </section>
 
@@ -247,9 +256,12 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <h1>Интерпозер PS5: замените <span class="grad">HDMI-чип за 1 700 R$</span> на чип за 80 R$.</h1>
       <p class="lead">Interposer Tech MeoW позволяет поставить Nuvoton/Panasonic MN864739 на плату, которая требует Realtek RTD2175P. Прозрачная гибкая плата, стабилизатор 1,8 В уже впаян, никаких проводов на плате. NOR вы конвертируете бесплатно нашей программой.</p>
       <div class="cta">
-        <a class="b loja magnetic" style="min-height:54px;font-size:17px" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить на Mercado Livre</a>
-        <a class="b loja magnetic" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить на Shopee</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить на Mercado Livre</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить на Shopee</a>
+        <a class="b wa magnetic so-intl" style="min-height:54px;font-size:17px" href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B5%D1%80%20%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D1%83%D1%8E%20%D1%83%20%D0%B2%D0%B0%D1%81%20(%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%2050%20%D1%88%D1%82%D1%83%D0%BA)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить напрямую в WhatsApp</a>
+        <a class="b magnetic" style="min-height:54px;font-size:17px" href="#mapa">Карта контрольных точек (PDF)</a>
       </div>
+      <p class="so-intl minimo">Покупка напрямую у Tech MeoW: минимальный заказ 50 штук.</p>
       <ul class="chips">
         <li><svg class="i"><use href="#i-check"/></svg>Прозрачная гибкая плата</li>
         <li><svg class="i"><use href="#i-check"/></svg>Стабилизатор 1,8 В впаян</li>
@@ -263,6 +275,20 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
         <canvas id="hero3d" aria-label="3D-модель интерпозера. Перетащите, чтобы повернуть."></canvas>
       </div>
       <p class="caption">3D-модель по реальному чертежу детали. Перетащите, чтобы повернуть и увидеть обе стороны.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="sintoma">
+    <div class="h"><span class="kick">Классический симптом</span><h2>PS5 включается, горит белым, но изображения нет?</h2><p>PS5 включается, загорается синий индикатор, потом белый, но изображения нет. Техник меняет HDMI-разъём, а изображения всё равно нет.</p></div>
+    <div class="card spot sintoma">
+      <ol class="sinais">
+        <li><i class="led azul" aria-hidden="true"></i><span>Включается с синим индикатором</span></li>
+        <li><i class="led branca" aria-hidden="true"></i><span>Переходит на белый</span></li>
+        <li><i class="led tela" aria-hidden="true"></i><span>Нет изображения</span></li>
+        <li><i class="led tela" aria-hidden="true"></i><span>Заменили HDMI-разъём, и ничего</span></li>
+      </ol>
+      <p>Если на плате стоит HDMI-чип <b>Realtek RTD2175P</b>, это классический признак того, что главная причина неисправности может быть в нём. Решение: снять Realtek и установить <b>Interposer Tech MeoW</b> с чипом <b>Nuvoton</b> или <b>Panasonic</b>.</p>
+      <div class="cta" style="margin-top:14px"><a class="b arrow" href="#como-funciona"><span>Как проходит замена</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
     </div>
   </section>
 
@@ -291,7 +317,25 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
         <article class="card passo"><span class="nro">2</span><h3>Интерпозер встаёт на его место</h3><p>Через прозрачную гибкую плату видны площадки платы снизу: вы выравниваете по ним, а не наугад. Нижняя сторона имеет распиновку RTD2175P, а маленькие отверстия позволяют пропаять паяльником капиллярным способом.</p><img src="../img/interposer-ps5-flex-transparente-na-placa.webp" width="1000" height="1333" loading="lazy" alt="Реальное фото гибкого интерпозера на плате PS5, плата видна сквозь него"></article>
         <article class="card passo"><span class="nro">3</span><h3>MN864739 ставится сверху</h3><p>Чип Nuvoton или Panasonic, в среднем за 80 R$, паяется на верхнюю сторону. Стрелка и треугольник на шелкографии показывают ориентацию и первый вывод.</p><img src="../img/ci-hdmi-nuvoton-mn864739-soldado-na-interposer.webp" width="960" height="1280" loading="lazy" alt="Реальное фото HDMI-чипа Nuvoton MN864739, впаянного на интерпозер на плате PS5"></article>
         <article class="card passo"><span class="nro">4</span><h3>Стабилизатор решает вопрос питания</h3><p>PMIC Realtek — маленький квадрат рядом с чипом — выдаёт 3,3 В и 0,9 В. Nuvoton использует 0,9 В и 1,8 В. Интерпозер берёт 3,3 В с вывода Realtek и подаёт их на вывод 1 стабилизатора U1, уже впаянного в деталь. Вывод 2 — GND, вывод 3 (EN) получает 0,9 В, а выход 1,8 В питает новый чип. Без проводов от PMIC CXD и без лишней нагрузки на эту цепь.</p><img src="../img/interposer-ps5-tech-meow.webp" width="773" height="1110" loading="lazy" alt="Интерпозер со стабилизатором 1,8 В U1, впаянным в углу"></article>
-        <article class="card passo"><span class="nro">5</span><h3>PS5 HDMI Tool конвертирует NOR</h3><p>Плата работает только с тем чипом, который указан в NOR. Бесплатная программа изменяет NOR через программатор CH341A, чтобы PS5 распознала новый чип. Запишите, включите — и изображение вернётся.</p><img src="../img/ps5-hdmi-tool-tela-do-programa-en.webp" width="1022" height="552" loading="lazy" alt="Экран PS5 HDMI Tool с вариантом записи NOR, настроенной под Nuvoton"></article>
+        <article class="card passo"><span class="nro">5</span><h3>PS5 HDMI Tool конвертирует NOR</h3><p>Плата работает только с тем чипом, который указан в NOR. Прочитайте NOR своим программатором и конвертируйте файл в бесплатной программе, чтобы PS5 распознала новый чип. Запишите, включите, и изображение вернётся.</p><img src="../img/ps5-hdmi-tool-tela-do-programa-ru.webp" width="1120" height="760" loading="lazy" alt="Экран PS5 HDMI Tool с открытой NOR от PS5, готовой к конвертации в Nuvoton или Panasonic"></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="mapa">
+    <div class="h"><span class="kick">Карта точек · бесплатный PDF</span><h2>Все точки для замеров до и после интерпозера</h2><p>Перед изменением NOR прозвоните все точки интерпозера по схеме. В карте 10 страниц, фото в высоком разрешении и цветовой код каждого сигнала.</p></div>
+    <div class="mapa">
+      <div class="paginas"><a href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-01-ru.webp" width="800" height="565" loading="lazy" alt="Обложка карты точек Interposer Tech MeoW"></a><a href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-03-ru.webp" width="800" height="565" loading="lazy" alt="Страница с цветовым кодом сигналов HDMI-чипа"></a><a href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-07-ru.webp" width="800" height="565" loading="lazy" alt="Страница с крупным планом выводов MN864739 на интерпозере"></a><a href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-09-ru.webp" width="800" height="565" loading="lazy" alt="Страница о стабилизаторе 1,8 В интерпозера"></a></div>
+      <div>
+        <ul class="lista">
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Сигналы с пояснениями.</b> Питание, тактовый сигнал, данные, I2C, сброс и прерывания: что измерять на стенде.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Цветовой код.</b> У каждого сигнала свой цвет, одинаковый на фото обеих плат.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Плата без интерпозера и с ним.</b> Контрольные точки на фото, крупным планом площадки Realtek и выводы MN864739.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Проект интерпозера.</b> Дорожки на обеих сторонах платы.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Стабилизатор 1,8 В.</b> Как интерпозер получает напряжение для MN864739 и что измерять на каждом выводе.</span></li>
+        </ul>
+        <div class="cta" style="margin-top:18px"><a class="b p magnetic" href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#i-down"/></svg>Открыть карту точек (PDF)</a></div>
+        <p class="minimo">На португальском, английском, испанском и русском. Программа тоже открывает карту кнопкой «Карта точек».</p>
       </div>
     </div>
   </section>
@@ -338,23 +382,23 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   </section>
 
   <section class="sec" id="programa">
-    <div class="h"><span class="kick">Программа</span><h2>PS5 HDMI Tool: NOR конвертируется бесплатно</h2><p>Интерпозер решает физическую часть. Часть с NOR берёт на себя наша программа — бесплатная, с открытым исходным кодом, сделанная для работы на столе.</p></div>
+    <div class="h"><span class="kick">Программа</span><h2>PS5 HDMI Tool: NOR конвертируется бесплатно</h2><p>Интерпозер решает физическую часть. Часть с NOR берёт на себя наша программа, бесплатная и портативная, сделанная для стенда.</p></div>
     <div class="programa">
-      <img class="janela" src="../img/ps5-hdmi-tool-tela-do-programa-en.webp" width="1022" height="552" loading="lazy" alt="Экран PS5 HDMI Tool: обнаружение программатора CH341A, чтение NOR, применение патча под Nuvoton и запись NOR">
+      <img class="janela" src="../img/ps5-hdmi-tool-tela-do-programa-ru.webp" width="1120" height="760" loading="lazy" alt="Экран PS5 HDMI Tool: NOR от PS5 подтверждена, данные платы и кнопки конвертации в Nuvoton, Panasonic или Realtek">
       <ul class="lista">
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Читает и проверяет.</b> Читает NOR дважды, сравнивает побайтно и сохраняет резервную копию, только если чтения совпали.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Конвертирует в обе стороны.</b> Realtek ⇄ Nuvoton/Panasonic, с предварительным просмотром перед записью.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Записывает с подтверждением.</b> Проверяет, стирает, записывает и сверяет, показывая прогресс на экране.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Анализирует файлы .bin.</b> Показывает HDMI-чип, MAC и данные платы, даже без подключённой платы.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Также есть</b> UART-ридер, тест геймпада и интерфейс на португальском, английском и испанском.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Всего один файл.</b> Просто откройте его в Windows. Если не хватает драйвера CH341A, программа предупредит и установит его.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Проверяет файл.</b> Размер, подпись и обе контрольные суммы NOR, а на экране HDMI-чип, модель, серийные номера и MAC.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Конвертирует в обе стороны.</b> Realtek ⇄ Nuvoton/Panasonic, не трогая данные консоли. Исходный файл никогда не меняется.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Работает с вашим программатором.</b> Прочитайте NOR программатором CH341A в его программе, конвертируйте здесь и запишите обратно.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Карта точек в программе.</b> Кнопка открывает PDF интерпозера, чтобы прозвонить точки до изменения NOR.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>На четырёх языках.</b> Португальский, английский, испанский и русский.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Один файл.</b> Скачайте и откройте в Windows, без установки. Программа сообщает о выходе новой версии.</span></li>
       </ul>
     </div>
     <div class="cta" style="margin-top:18px">
       <a class="b p magnetic" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><svg class="i"><use href="#i-down"/></svg>Скачать программу (.exe)</a>
-      <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener"><span>Исходный код на GitHub</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener"><span>Смотреть на GitHub</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
     </div>
-    <p class="aviso"><b>Прежде чем записывать плату клиента:</b> проверьте в журнале, что контрольная сумма конвертации исправлена (resolved). Если программа сообщает, что нет, используйте файл только на тестовой плате.</p>
+    <p class="aviso"><b>Перед записью в плату клиента:</b> сохраните исходное чтение NOR. Если консоль осталась без изображения после версии старше 1.1.0, конвертируйте заново из этого исходного чтения.</p>
   </section>
 
   <aside class="ad hidden" id="adSlotPrograma" aria-label="Реклама"><span class="adtag">Реклама</span><div class="midia" id="adMediaPrograma"></div></aside>
@@ -363,11 +407,11 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <div class="h"><span class="kick">Установка</span><h2>Как установить интерпозер на PS5 Slim</h2><p>Краткое описание процесса. Полная пошаговая инструкция с фотографиями и расположением HDMI-чипа — в руководстве.</p></div>
     <ol class="steps">
       <li class="card"><h3>Резервная копия NOR</h3><p>Прочитайте NOR с помощью CH341A, прежде чем браться за паяльник.</p></li>
-      <li class="card"><h3>Создайте конвертацию</h3><p>В программе выберите nuvoton и примените патч, чтобы получить файл. Пока ничего не записывайте.</p></li>
+      <li class="card"><h3>Создайте конвертацию</h3><p>Откройте чтение в программе и конвертируйте в Nuvoton или Panasonic. Пока не записывайте.</p></li>
       <li class="card"><h3>Снимите RTD2175P</h3><p>Флюсом и горячим воздухом снимите чип и очистите площадки.</p></li>
       <li class="card"><h3>Припаяйте интерпозер</h3><p>Паста 183 °C: совместите первый вывод, глядя сквозь гибкую плату, и выполните оплавление.</p></li>
       <li class="card"><h3>Припаяйте MN864739</h3><p>На верхнюю сторону, соблюдая стрелку на шелкографии.</p></li>
-      <li class="card"><h3>Проверьте</h3><p>Лупа или микроскоп и мультиметр — до подачи питания.</p></li>
+      <li class="card"><h3>Проверьте</h3><p>Лупа или микроскоп и мультиметр: прозвоните точки по карте точек до подачи питания.</p></li>
       <li class="card"><h3>Запишите и проверьте</h3><p>Запишите конвертированный файл, включите консоль и проверьте изображение.</p></li>
       <li class="card semnro" style="display:flex;flex-direction:column;justify-content:center;gap:10px"><h3 style="margin:0">Нужна пошаговая инструкция?</h3><a class="b arrow" href="guia/"><span>Открыть полное руководство</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a><a class="b" href="../pdf/mapa-de-pontos-interposer-ru.pdf" target="_blank" rel="noopener">Карта контрольных точек (PDF)</a></li>
     </ol>
@@ -382,13 +426,16 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   </section>
 
   <section class="sec" id="comprar">
-    <div class="h"><span class="kick">Купить</span><h2>Деталь — в магазинах, программа — бесплатно</h2></div>
+    <div class="h"><span class="kick">Купить</span><h2>Деталь — напрямую от нас, программа — бесплатно</h2></div>
     <div class="prices">
-      <article class="card price best spot"><span class="tag">Interposer Tech MeoW</span><div class="val">Цена <small>в магазинах</small></div><p>Продаётся на Mercado Livre и Shopee (Бразилия).</p>
+      <article class="card price best spot so-pt"><span class="tag">Interposer Tech MeoW</span><div class="val">Цена <small>в магазинах</small></div><p>Продаётся на Mercado Livre и Shopee (Бразилия).</p>
         <ul><li><svg class="i"><use href="#i-check"/></svg>Прозрачная гибкая плата с обеими распиновками</li><li><svg class="i"><use href="#i-check"/></svg>Стабилизатор 1,8 В и конденсаторы установлены</li><li><svg class="i"><use href="#i-check"/></svg>Для MN864739: Nuvoton или Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Уточните в магазине, входит ли чип в комплект</li></ul>
         <div class="cta"><a class="b loja" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a><a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a></div></article>
+      <article class="card price best spot so-intl"><span class="tag">Interposer Tech MeoW</span><div class="val">Покупка напрямую <small>в WhatsApp</small></div><p>Продаём напрямую от Tech MeoW, минимальный заказ 50 штук.</p>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Прозрачная гибкая плата с обеими распиновками</li><li><svg class="i"><use href="#i-check"/></svg>Стабилизатор 1,8 В и конденсаторы установлены</li><li><svg class="i"><use href="#i-check"/></svg>Для MN864739: Nuvoton или Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Минимальный заказ 50 штук</li></ul>
+        <div class="cta"><a class="b wa" href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B5%D1%80%20%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D1%83%D1%8E%20%D1%83%20%D0%B2%D0%B0%D1%81%20(%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%2050%20%D1%88%D1%82%D1%83%D0%BA)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Написать в WhatsApp</a></div></article>
       <article class="card price spot"><span class="tag alt">PS5 HDMI Tool</span><div class="val">Бесплатно</div><p>Без регистрации и без установки.</p>
-        <ul><li><svg class="i"><use href="#i-check"/></svg>Чтение, резервная копия, конвертация и запись NOR</li><li><svg class="i"><use href="#i-check"/></svg>Работает с программатором CH341A в Windows</li><li><svg class="i"><use href="#i-check"/></svg>Сообщает о выходе новой версии</li></ul>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Конвертация NOR в обе стороны</li><li><svg class="i"><use href="#i-check"/></svg>Портативная, для Windows: просто откройте</li><li><svg class="i"><use href="#i-check"/></svg>Сообщает о выходе новой версии</li></ul>
         <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><span>Скачать программу</span><span class="ar"><svg class="i"><use href="#i-down"/></svg></span></a></article>
     </div>
   </section>
@@ -396,16 +443,17 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   <section class="sec" id="faq">
     <div class="h"><span class="kick">Вопросы</span><h2>Частые вопросы о HDMI-чипе PS5</h2></div>
     <div class="faq">
+      <details><summary>PS5 включается, переходит на белый индикатор, но изображения нет. Может, виноват Realtek?</summary><p>Может. PS5 включается, загорается синий индикатор, потом белый, но изображения нет; техник меняет HDMI-разъём, а изображения всё равно нет. Если на плате стоит HDMI-чип Realtek RTD2175P, это классический признак того, что главная причина неисправности может быть в нём. Решение: снять Realtek и установить Interposer Tech MeoW с чипом Nuvoton или Panasonic.</p></details>
       <details><summary>Что такое интерпозер для PS5?</summary><p>Это тонкая переходная плата, которая ставится между материнской платой и HDMI-чипом. Interposer Tech MeoW нижней стороной припаивается к площадкам Realtek RTD2175P, а на верхнюю сторону ставится Nuvoton/Panasonic MN864739.</p></details>
       <details><summary>Как узнать, стоит ли в моей PS5 HDMI-чип Realtek?</summary><p>Посмотрите маркировку чипа между APU и разъёмом HDMI: там должно быть написано RTD2175P. Не полагайтесь только на расположение, особенно если плата уже побывала в ремонте. PS5 HDMI Tool также показывает HDMI-чип, прописанный в NOR.</p></details>
       <details><summary>С какой PS5 работает интерпозер?</summary><p>Деталь и программа сделаны для плат PS5 Slim с HDMI-чипом Realtek RTD2175P.</p></details>
-      <details><summary>Нужно ли менять NOR после замены чипа?</summary><p>Да. Плата, которая с завода идёт с Realtek, работает только с Realtek. PS5 HDMI Tool изменяет NOR через программатор CH341A, чтобы консоль распознала Nuvoton или Panasonic.</p></details>
+      <details><summary>Нужно ли менять NOR после замены чипа?</summary><p>Да. Плата, которая с завода идёт с Realtek, работает только с Realtek. Прочитайте NOR своим программатором и конвертируйте файл в PS5 HDMI Tool, чтобы консоль распознала Nuvoton или Panasonic.</p></details>
       <details><summary>Подходят ли чипы Nuvoton и Panasonic?</summary><p>Да. Оба — это один и тот же MN864739, который на рынке запчастей продаётся под двумя марками.</p></details>
-      <details><summary>Сколько стоит HDMI-чип PS5?</summary><p>Для ориентира: в Бразилии Realtek RTD2175P стоит около 1 700 R$ только за деталь, а MN864739 — в среднем около 80 R$. Цены меняются вместе с рынком. Цена интерпозера указана в наших магазинах на Mercado Livre и Shopee (Бразилия).</p></details>
+      <details><summary>Сколько стоит HDMI-чип PS5?</summary><p>Для ориентира: в Бразилии Realtek RTD2175P стоит около 1 700 R$ только за деталь, а MN864739 — в среднем около 80 R$. Цены меняются вместе с рынком. За пределами Бразилии мы продаём интерпозер напрямую через WhatsApp, минимальный заказ 50 штук.</p></details>
       <details><summary>Нужно ли паять провода на плату?</summary><p>Нет. Стабилизатор U1, уже впаянный в деталь, берёт 3,3 В с площадки Realtek и выдаёт 1,8 В, нужные MN864739.</p></details>
       <details><summary>Какое оборудование нужно?</summary><p>Программатор CH341A, термовоздушная паяльная станция, прецизионный паяльник, флюс, низкотемпературная паяльная паста, мультиметр и микроскоп или лупа.</p></details>
       <details><summary>Можно ли сделать это без опыта микропайки?</summary><p>Не рекомендуем. Эта работа для мастеров с опытом микропайки и прошивки NOR. Без подготовки можно полностью погубить материнскую плату.</p></details>
-      <details><summary>После замены PS5 осталась без изображения. Что проверить?</summary><p>Если консоль включается нормально, сначала подозревайте пайку: непропай, перемычку припоя или смещённый чип. Если она зависает на синем экране проверки, убедитесь, что программа показала контрольную сумму конвертации как исправленную (resolved).</p></details>
+      <details><summary>После замены PS5 осталась без изображения. Что проверить?</summary><p>Если консоль включается нормально, сначала проверьте пайку: холодный контакт, перемычку или сдвинутый чип. Если зависает на синем экране проверки, убедитесь, что записали конвертированный файл с _NUVOTON или _PANASONIC в имени, а не исходную резервную копию.</p></details>
     </div>
   </section>
 
@@ -415,8 +463,9 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <h2>У вас на столе лежит PS5 без изображения?</h2>
     <p style="margin-bottom:18px">Купите интерпозер, скачайте бесплатную программу и закройте ремонт. У вас сервисный центр, магазин или канал? Напишите нам о партнёрстве.</p>
     <div class="cta">
-      <a class="b loja magnetic" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a>
-      <a class="b loja magnetic" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a>
+      <a class="b loja magnetic so-pt" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a>
+      <a class="b loja magnetic so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a>
+      <a class="b wa magnetic so-intl" href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B5%D1%80%20%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D1%83%D1%8E%20%D1%83%20%D0%B2%D0%B0%D1%81%20(%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%2050%20%D1%88%D1%82%D1%83%D0%BA)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Купить напрямую в WhatsApp</a>
       <a class="b wa" href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE." target="_blank" rel="noopener">WhatsApp · партнёрство</a>
     </div>
   </div></section>
@@ -439,7 +488,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <a href="https://www.instagram.com/tech_meow.oficial" target="_blank" rel="noopener" aria-label="Instagram Tech MeoW"><svg><use href="#s-ig"/></svg></a>
       <a href="https://www.youtube.com/@techmeow" target="_blank" rel="noopener" aria-label="YouTube Tech MeoW"><svg><use href="#s-yt"/></svg></a>
       <a href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE." target="_blank" rel="noopener" aria-label="WhatsApp для партнёров"><svg><use href="#s-wa"/></svg></a>
-      <a href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener" aria-label="Код на GitHub"><svg><use href="#s-gh"/></svg></a>
+      <a href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener" aria-label="PS5 HDMI Tool на GitHub"><svg><use href="#s-gh"/></svg></a>
     </div>
     WhatsApp: <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">+55 21 96654-7296</a><br>Instagram: <a href="https://www.instagram.com/tech_meow.oficial" target="_blank" rel="noopener">@tech_meow.oficial</a>
   </div>
@@ -449,8 +498,9 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 </div></footer>
 
 <div class="mdl" id="mDl">
-  <a class="b loja" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener">Mercado Livre</a>
-  <a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee</a>
+  <a class="b loja so-pt" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener">Mercado Livre</a>
+  <a class="b loja so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee</a>
+  <a class="b wa so-intl" href="https://wa.me/5521966547296?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%AF%20%D1%81%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B%20PS5%20HDMI%20Tool%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%B7%D0%B5%D1%80%20%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D1%83%D1%8E%20%D1%83%20%D0%B2%D0%B0%D1%81%20(%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%2050%20%D1%88%D1%82%D1%83%D0%BA)." target="_blank" rel="noopener">Купить в WhatsApp</a>
 </div>
 <script defer src="../vendor/gsap.min.js"></script>
 <script defer src="../vendor/ScrollTrigger.min.js"></script>

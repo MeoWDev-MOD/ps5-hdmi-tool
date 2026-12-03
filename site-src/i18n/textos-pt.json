@@ -25,9 +25,19 @@
   "pt": "Interposer flex transparente, com regulador de 1,8 V já soldado e sem fio na placa. O programa para converter a NOR é grátis."
  },
  {
-  "k": "a89fc4c1e7",
+  "k": "f91e02daa5",
   "pagina": "index.html",
-  "pt": "Programa gratuito que lê, grava e converte a NOR de placas PS5 Slim para trocar o CI HDMI Realtek RTD2175P pelo Nuvoton/Panasonic MN864739, com leitor CH341A."
+  "pt": "Programa gratuito e portátil para Windows que converte o arquivo da NOR de placas PS5 Slim para trocar o CI HDMI Realtek RTD2175P pelo Nuvoton/Panasonic MN864739."
+ },
+ {
+  "k": "f3f43a2ec0",
+  "pagina": "index.html",
+  "pt": "O PS5 liga, vai para a luz branca e não dá imagem. Pode ser o Realtek?"
+ },
+ {
+  "k": "423a438129",
+  "pagina": "index.html",
+  "pt": "Pode. O PS5 liga, acende a luz azul, passa para a luz branca e não dá imagem; o técnico troca o conector HDMI e continua sem imagem. Se a placa tem o CI HDMI Realtek RTD2175P, esse é o sintoma clássico de que ele pode ser o principal causador do defeito. A solução é remover o Realtek e aplicar a Interposer Tech MeoW com um chip Nuvoton ou Panasonic."
  },
  {
   "k": "fa2c391cf3",
@@ -65,9 +75,9 @@
   "pt": "Precisa mexer na NOR depois de trocar o chip?"
  },
  {
-  "k": "9236e9a1ff",
+  "k": "2d9491acb7",
   "pagina": "index.html",
-  "pt": "Sim. A placa que sai de fábrica com Realtek só conversa com o Realtek. O PS5 HDMI Tool altera a NOR pelo leitor CH341A para o console reconhecer o Nuvoton ou Panasonic."
+  "pt": "Sim. A placa que sai de fábrica com Realtek só conversa com o Realtek. Leia a NOR com a sua gravadora e converta o arquivo no PS5 HDMI Tool para o console reconhecer o Nuvoton ou Panasonic."
  },
  {
   "k": "c472313867",
@@ -125,9 +135,9 @@
   "pt": "O PS5 ficou sem vídeo depois da troca. O que olhar?"
  },
  {
-  "k": "cdc4dca78b",
+  "k": "6d92719294",
   "pagina": "index.html",
-  "pt": "Se o console liga normalmente, suspeite primeiro da solda: pino frio, ponte ou chip deslocado. Se trava na tela azul de checagem, confira se o checksum da conversão saiu como resolvido no programa."
+  "pt": "Se o console liga normalmente, suspeite primeiro da solda: pino frio, ponte ou chip deslocado. Se trava na tela azul de checagem, confira se gravou o arquivo convertido, com _NUVOTON ou _PANASONIC no nome, e não o backup original."
  },
  {
   "k": "9c17140691",
@@ -148,6 +158,11 @@
   "k": "a3a7b250b2",
   "pagina": "index.html",
   "pt": "Como funciona"
+ },
+ {
+  "k": "8150130605",
+  "pagina": "index.html",
+  "pt": "Mapa de pontos"
  },
  {
   "k": "be62ddc902",
@@ -195,9 +210,9 @@
   "pt": "Converta a NOR com o PS5 HDMI Tool"
  },
  {
-  "k": "9de0aad3eb",
+  "k": "a5c60be958",
   "pagina": "index.html",
-  "pt": "Lê, faz backup e converte a NOR do PS5 Slim pelo leitor CH341A."
+  "pt": "Leia a NOR com a sua gravadora, converta o arquivo aqui e grave de volta."
  },
  {
   "k": "3101bec4ba",
@@ -228,6 +243,21 @@
   "k": "0509d6d27a",
   "pagina": "index.html",
   "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar na Shopee"
+ },
+ {
+  "k": "2123dd79f1",
+  "pagina": "index.html",
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar direto pelo WhatsApp"
+ },
+ {
+  "k": "647b99415c",
+  "pagina": "index.html",
+  "pt": "Mapa de pontos (PDF)"
+ },
+ {
+  "k": "273163b29d",
+  "pagina": "index.html",
+  "pt": "Compra direta com a Tech MeoW: pedido mínimo de 50 peças."
  },
  {
   "k": "f61267df02",
@@ -263,6 +293,51 @@
   "k": "cfca566a0e",
   "pagina": "index.html",
   "pt": "Modelo 3D feito do desenho real da peça. Arraste para girar e ver as duas faces."
+ },
+ {
+  "k": "e54571275f",
+  "pagina": "index.html",
+  "pt": "Sintoma clássico"
+ },
+ {
+  "k": "92e28a854c",
+  "pagina": "index.html",
+  "pt": "PS5 liga, vai para a luz branca e não dá imagem?"
+ },
+ {
+  "k": "f6343ffa78",
+  "pagina": "index.html",
+  "pt": "O PS5 liga, acende a luz azul, passa para a luz branca, mas não dá imagem. O técnico troca o conector HDMI e, mesmo assim, continua sem imagem."
+ },
+ {
+  "k": "8b3c07da2c",
+  "pagina": "index.html",
+  "pt": "Liga com a luz azul"
+ },
+ {
+  "k": "5d1b4df47e",
+  "pagina": "index.html",
+  "pt": "Passa para a luz branca"
+ },
+ {
+  "k": "3238c44628",
+  "pagina": "index.html",
+  "pt": "Não dá imagem"
+ },
+ {
+  "k": "77356e6fe6",
+  "pagina": "index.html",
+  "pt": "Trocou o conector HDMI e nada"
+ },
+ {
+  "k": "a9bf21da33",
+  "pagina": "index.html",
+  "pt": "Se a placa tem o CI HDMI <b>Realtek RTD2175P</b>, esse é o sintoma clássico de que ele pode ser o principal causador do defeito. A solução é remover o Realtek e aplicar a <b>Interposer Tech MeoW</b> com um chip <b>Nuvoton</b> ou <b>Panasonic</b>."
+ },
+ {
+  "k": "bc03c58506",
+  "pagina": "index.html",
+  "pt": "Ver como funciona a troca"
  },
  {
   "k": "0bbf1a8fde",
@@ -395,14 +470,84 @@
   "pt": "O PS5 HDMI Tool converte a NOR"
  },
  {
-  "k": "d578259f0a",
+  "k": "9a0a941468",
   "pagina": "index.html",
-  "pt": "A placa só conversa com o chip que a NOR manda. O programa, grátis, altera a NOR pelo leitor CH341A para o PS5 reconhecer o chip novo. Grave, ligue e o vídeo volta."
+  "pt": "A placa só conversa com o chip que a NOR manda. Leia a NOR com a sua gravadora e converta o arquivo no programa, grátis, para o PS5 reconhecer o chip novo. Grave, ligue e o vídeo volta."
  },
  {
-  "k": "a359821a9e",
+  "k": "8ae91d9346",
   "pagina": "index.html",
-  "pt": "Tela do PS5 HDMI Tool com a opção de gravar a NOR configurada para Nuvoton"
+  "pt": "Tela do PS5 HDMI Tool com a NOR de PS5 aberta, pronta para converter para Nuvoton ou Panasonic"
+ },
+ {
+  "k": "c13c73f85a",
+  "pagina": "index.html",
+  "pt": "Mapa de pontos · PDF grátis"
+ },
+ {
+  "k": "c4d2bb1a7e",
+  "pagina": "index.html",
+  "pt": "Todos os pontos para medir, antes e depois da interposer"
+ },
+ {
+  "k": "cb038c2468",
+  "pagina": "index.html",
+  "pt": "Antes de mexer na NOR, confira se todos os pontos do interposer estão dando continuidade, conforme o esquemático. O mapa tem 10 páginas, com fotos em alta resolução e o código de cores de cada sinal."
+ },
+ {
+  "k": "cafe4ace07",
+  "pagina": "index.html",
+  "pt": "Capa do mapa de pontos da Interposer Tech MeoW"
+ },
+ {
+  "k": "eaf0645f64",
+  "pagina": "index.html",
+  "pt": "Página do código de cores dos sinais do CI HDMI"
+ },
+ {
+  "k": "148810d9b8",
+  "pagina": "index.html",
+  "pt": "Página com o zoom dos pinos do MN864739 na interposer"
+ },
+ {
+  "k": "b6a0bea62e",
+  "pagina": "index.html",
+  "pt": "Página do regulador de 1,8 V da interposer"
+ },
+ {
+  "k": "9776cacae0",
+  "pagina": "index.html",
+  "pt": "<b>Os sinais explicados.</b> Alimentação, clock, dados, I2C, reset e avisos, com o que medir na bancada."
+ },
+ {
+  "k": "0e471a894e",
+  "pagina": "index.html",
+  "pt": "<b>Código de cores.</b> Cada sinal com a sua cor, igual nas fotos das duas placas."
+ },
+ {
+  "k": "abe4c525b4",
+  "pagina": "index.html",
+  "pt": "<b>Placa sem e com a interposer.</b> Os pontos de teste nas fotos, com zoom nos pads do Realtek e nos pinos do MN864739."
+ },
+ {
+  "k": "6c82bd57bb",
+  "pagina": "index.html",
+  "pt": "<b>Projeto da interposer.</b> As trilhas das duas faces da peça."
+ },
+ {
+  "k": "ad69d667cc",
+  "pagina": "index.html",
+  "pt": "<b>Regulador de 1,8 V.</b> Como a interposer gera a tensão do MN864739 e o que medir em cada pino."
+ },
+ {
+  "k": "d228bfc1b6",
+  "pagina": "index.html",
+  "pt": "<svg class=\"i\"><use href=\"#i-down\"/></svg>Abrir o mapa de pontos (PDF)"
+ },
+ {
+  "k": "19700a04e6",
+  "pagina": "index.html",
+  "pt": "Em português, inglês, espanhol e russo. O programa também abre o mapa no botão \"Mapa de pontos\"."
  },
  {
   "k": "2dc4f25046",
@@ -665,44 +810,44 @@
   "pt": "PS5 HDMI Tool: a NOR convertida de graça"
  },
  {
-  "k": "e2fd2dfc8c",
+  "k": "4ab85880c0",
   "pagina": "index.html",
-  "pt": "A interposer resolve a parte física. A parte da NOR é com o nosso programa, gratuito e de código aberto, feito para a bancada."
+  "pt": "A interposer resolve a parte física. A parte da NOR é com o nosso programa, gratuito e portátil, feito para a bancada."
  },
  {
-  "k": "e455b4c53f",
+  "k": "2921013740",
   "pagina": "index.html",
-  "pt": "Tela do PS5 HDMI Tool: detectar leitor CH341A, ler a NOR, aplicar patch para Nuvoton e gravar na NOR"
+  "pt": "Tela do PS5 HDMI Tool: NOR de PS5 confirmada, dados da placa e os botões para converter para Nuvoton, Panasonic ou Realtek"
  },
  {
-  "k": "98b75dc4f8",
+  "k": "b4c477ebbb",
   "pagina": "index.html",
-  "pt": "<b>Lê e confere.</b> Lê a NOR duas vezes, compara byte a byte e só salva o backup se bater."
+  "pt": "<b>Confere o arquivo.</b> Tamanho, assinatura e os dois checksums da NOR, com o chip HDMI, o modelo, os seriais e o MAC na tela."
  },
  {
-  "k": "3c31e197eb",
+  "k": "2e2501079d",
   "pagina": "index.html",
-  "pt": "<b>Converte nos dois sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, com pré-visualização antes de gravar."
+  "pt": "<b>Converte nos dois sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, sem mexer nos dados do console. O arquivo original nunca é alterado."
  },
  {
-  "k": "02a552e352",
+  "k": "7ac9c09200",
   "pagina": "index.html",
-  "pt": "<b>Grava com confirmação.</b> Confere, apaga, grava e verifica, com o progresso na tela."
+  "pt": "<b>Funciona com a sua gravadora.</b> Leia a NOR com o CH341A e o programa dele, converta aqui e grave de volta."
  },
  {
-  "k": "10ebb3e76a",
+  "k": "cf358b46a7",
   "pagina": "index.html",
-  "pt": "<b>Analisa arquivo .bin.</b> Mostra o chip HDMI, o MAC e os dados da placa, mesmo sem placa conectada."
+  "pt": "<b>Mapa de pontos no programa.</b> Um botão abre o PDF da interposer para conferir a continuidade antes de mexer na NOR."
  },
  {
-  "k": "869931b5e6",
+  "k": "243efde967",
   "pagina": "index.html",
-  "pt": "<b>Ainda vem com</b> leitor UART, teste de controle e interface em português, inglês e espanhol."
+  "pt": "<b>Em quatro idiomas.</b> Português, inglês, espanhol e russo."
  },
  {
-  "k": "a3d9f7b05d",
+  "k": "7d79bd1ed2",
   "pagina": "index.html",
-  "pt": "<b>Um arquivo só.</b> É abrir no Windows. Se faltar o driver do CH341A, o programa avisa e instala."
+  "pt": "<b>Um arquivo só.</b> É baixar e abrir no Windows, sem instalar. Avisa quando sai versão nova."
  },
  {
   "k": "d653750222",
@@ -710,14 +855,14 @@
   "pt": "<svg class=\"i\"><use href=\"#i-down\"/></svg>Baixar o programa (.exe)"
  },
  {
-  "k": "fcab6fa86f",
+  "k": "c00d4b2057",
   "pagina": "index.html",
-  "pt": "Ver o código no GitHub"
+  "pt": "Ver no GitHub"
  },
  {
-  "k": "2ef811700f",
+  "k": "dbcb545726",
   "pagina": "index.html",
-  "pt": "<b>Antes de gravar em placa de cliente:</b> confira no log se o checksum da conversão saiu como resolvido. Se o programa avisar que não resolveu, use só em placa de bancada."
+  "pt": "<b>Antes de gravar em placa de cliente:</b> guarde a leitura original da NOR. Se o console ficou sem vídeo com uma versão anterior à 1.1.0, converta de novo a partir dessa leitura original."
  },
  {
   "k": "44ed32420d",
@@ -745,9 +890,9 @@
   "pt": "Gere a conversão"
  },
  {
-  "k": "5649d26b12",
+  "k": "6db11e7de3",
   "pagina": "index.html",
-  "pt": "No programa, escolha nuvoton e pré-visualize. Ainda não grave."
+  "pt": "Abra a leitura no programa e converta para Nuvoton ou Panasonic. Ainda não grave."
  },
  {
   "k": "0efe32709c",
@@ -785,9 +930,9 @@
   "pt": "Inspecione"
  },
  {
-  "k": "2c5b8bf79e",
+  "k": "309c09312d",
   "pagina": "index.html",
-  "pt": "Lupa ou microscópio e multímetro, antes de energizar."
+  "pt": "Lupa ou microscópio e multímetro: confira a continuidade no mapa de pontos antes de energizar."
  },
  {
   "k": "a6afc743d2",
@@ -808,11 +953,6 @@
   "k": "022712f063",
   "pagina": "index.html",
   "pt": "Abrir o guia completo"
- },
- {
-  "k": "647b99415c",
-  "pagina": "index.html",
-  "pt": "Mapa de pontos (PDF)"
  },
  {
   "k": "1287141ccf",
@@ -890,6 +1030,26 @@
   "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Shopee"
  },
  {
+  "k": "6f3d59e514",
+  "pagina": "index.html",
+  "pt": "Compra direta <small>pelo WhatsApp</small>"
+ },
+ {
+  "k": "7ed0b1876d",
+  "pagina": "index.html",
+  "pt": "Vendemos direto da Tech MeoW, com pedido mínimo de 50 peças."
+ },
+ {
+  "k": "1f71b81f93",
+  "pagina": "index.html",
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Pedido mínimo de 50 peças"
+ },
+ {
+  "k": "e1b93bd20b",
+  "pagina": "index.html",
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Falar no WhatsApp"
+ },
+ {
   "k": "26f630caad",
   "pagina": "index.html",
   "pt": "Grátis"
@@ -900,14 +1060,14 @@
   "pt": "Sem cadastro e sem instalação."
  },
  {
-  "k": "437bd4cae8",
+  "k": "6983040aff",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Leitura, backup, conversão e gravação da NOR"
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Conversão da NOR nos dois sentidos"
  },
  {
-  "k": "f5374adc9e",
+  "k": "9bec609d7f",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Funciona com leitor CH341A, no Windows"
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Portátil, para Windows: é só abrir"
  },
  {
   "k": "7a609d8ab5",
@@ -1015,9 +1175,9 @@
   "pt": "WhatsApp para parcerias"
  },
  {
-  "k": "9873e9a96e",
+  "k": "5a074ea4ca",
   "pagina": "index.html",
-  "pt": "Código no GitHub"
+  "pt": "PS5 HDMI Tool no GitHub"
  },
  {
   "k": "a40c2e3964",
@@ -1068,6 +1228,16 @@
   "k": "25b7ed8097",
   "pagina": "index.html",
   "pt": "Shopee"
+ },
+ {
+  "k": "f008f440ad",
+  "pagina": "index.html",
+  "pt": "Comprar pelo WhatsApp"
+ },
+ {
+  "k": "19ad60c825",
+  "pagina": "index.html",
+  "pt": "Olá! Vim pela página do PS5 HDMI Tool e quero comprar a interposer direto com vocês (pedido mínimo de 50 peças)."
  },
  {
   "k": "66d4e53b0b",
@@ -1405,19 +1575,19 @@
   "pt": "1. Backup da NOR, antes de tudo"
  },
  {
-  "k": "abe0f9c416",
+  "k": "fa026e0522",
   "pagina": "guia/index.html",
-  "pt": "Conecte o CH341A na NOR, ainda com o RTD2175P original, e abra o PS5 HDMI Tool na aba <strong>Leitor CH341A</strong>."
+  "pt": "Conecte o CH341A na NOR, ainda com o RTD2175P original, e leia a NOR com o programa da sua gravadora."
  },
  {
-  "k": "4ed6148f74",
+  "k": "9a07665cf2",
   "pagina": "guia/index.html",
-  "pt": "Clique em <strong>1. Detectar leitor CH341A</strong> e depois em <strong>2. Ler NOR</strong>. O programa lê duas vezes, compara e salva <code>DUMP1.bin</code> e <code>DUMP2.bin</code>."
+  "pt": "Leia duas vezes e compare os dois arquivos. Guarde a leitura como backup original do console."
  },
  {
-  "k": "e21b2afa90",
+  "k": "0742c367cf",
   "pagina": "guia/index.html",
-  "pt": "Se a leitura não bater, o programa avisa e não salva nada: refaça o contato do leitor antes de seguir."
+  "pt": "Se as duas leituras não baterem, refaça o contato do leitor antes de seguir."
  },
  {
   "k": "3d16e66aee",
@@ -1425,24 +1595,19 @@
   "pt": "2. Gere a conversão, ainda sem solda"
  },
  {
-  "k": "77ba9f1a65",
+  "k": "3b7abb6101",
   "pagina": "guia/index.html",
-  "pt": "Em <strong>3. Aplicar patch (chip HDMI)</strong>, escolha <strong>nuvoton</strong> e clique em <strong>Aplicar patch</strong>. Esse botão só prepara o arquivo: ainda não grava nada na placa."
+  "pt": "Abra a leitura no PS5 HDMI Tool. Confira se ele mostra <strong>NOR de PS5 confirmada</strong>, o chip atual <strong>Realtek RTD2175P</strong> e o checksum <strong>íntegro</strong>, e se os dados batem com a etiqueta do console."
  },
  {
-  "k": "43519d173f",
+  "k": "57c7a95f0b",
   "pagina": "guia/index.html",
-  "pt": "O programa salva <code>REALTEK_FOR_NUVOTON.bin</code> junto do backup. É esse arquivo que você grava depois da troca física."
+  "pt": "Clique em <strong>Nuvoton</strong> ou <strong>Panasonic</strong>. O programa salva o arquivo convertido ao lado do original, com o chip no nome, por exemplo <code>PS5 Slim_NUVOTON.bin</code>. É esse arquivo que você grava depois da troca física. O original não muda."
  },
  {
-  "k": "f5d5a6efdc",
+  "k": "7a1f5d0154",
   "pagina": "guia/index.html",
-  "pt": "Confira no log se o checksum saiu como resolvido. Se saiu como não resolvido, pare e <a href=\"https://wa.me/5521966547296\" target=\"_blank\" rel=\"noopener\">fale com a gente</a> antes de seguir em placa de cliente."
- },
- {
-  "k": "c51a7863f0",
-  "pagina": "guia/index.html",
-  "pt": "Não clique em Gravar na NOR ainda."
+  "pt": "Não grave a NOR ainda."
  },
  {
   "k": "dfc27be885",
@@ -1550,6 +1715,11 @@
   "pt": "Teste continuidade e curto com o multímetro entre trilhas vizinhas e contra o terra."
  },
  {
+  "k": "5c8919db58",
+  "pagina": "guia/index.html",
+  "pt": "Confira a continuidade de todos os pontos da interposer no <a href=\"../pdf/mapa-de-pontos-interposer-pt.pdf\" target=\"_blank\" rel=\"noopener\">mapa de pontos (PDF)</a>."
+ },
+ {
   "k": "a51eb411b4",
   "pagina": "guia/index.html",
   "pt": "7. Grave a NOR convertida e teste"
@@ -1560,14 +1730,14 @@
   "pt": "Conecte o CH341A na NOR novamente."
  },
  {
-  "k": "49824e7fa0",
+  "k": "00fac192bc",
   "pagina": "guia/index.html",
-  "pt": "No programa, use <strong>Carregar arquivo .bin para gravar...</strong> e selecione o <code>REALTEK_FOR_NUVOTON.bin</code> do passo 2. É esse o arquivo certo, não um backup antigo."
+  "pt": "No programa da sua gravadora, grave o arquivo convertido no passo 2, por exemplo <code>PS5 Slim_NUVOTON.bin</code>. É esse o arquivo certo, não o backup original."
  },
  {
-  "k": "76b936270c",
+  "k": "2588b6f593",
   "pagina": "guia/index.html",
-  "pt": "Confirme a gravação (o programa pede confirmação dupla e a palavra <code>GRAVAR</code>) e aguarde as 4 etapas: conferir, apagar, gravar e verificar."
+  "pt": "Apague, grave e verifique a gravação no programa da gravadora."
  },
  {
   "k": "d8a7dc858f",
@@ -1585,9 +1755,9 @@
   "pt": "<strong>Sem vídeo, mas o console liga normal:</strong> suspeite primeiro da solda (pino frio, ponte ou chip deslocado) antes de mexer na NOR de novo."
  },
  {
-  "k": "914f6f1bd7",
+  "k": "fc4720d9a4",
   "pagina": "guia/index.html",
-  "pt": "<strong>Trava na tela azul de checagem:</strong> confira se o checksum da conversão saiu como resolvido para a revisão de Wi-Fi dessa placa."
+  "pt": "<strong>Trava na tela azul de checagem:</strong> confira se gravou o arquivo convertido, com <code>_NUVOTON</code> ou <code>_PANASONIC</code> no nome, e não o backup original. Se a conversão foi feita com uma versão anterior à 1.1.0, converta de novo a partir do backup original."
  },
  {
   "k": "f882644d53",

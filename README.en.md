@@ -18,7 +18,7 @@ but gives **no picture**. The technician replaces the HDMI port and there is
 
 If the board has the **Realtek RTD2175P** HDMI chip, this is the classic
 sign that it may be the main cause of the fault. The fix is to remove the
-Realtek, install the **[Tech MeoW Interposer](https://techmeow.app/ps5-hdmi-tool/en/)**
+Realtek, install the **[Interposer Tech MeoW](https://techmeow.app/ps5-hdmi-tool/en/)**
 with a **Nuvoton** or **Panasonic** (MN864739) chip and convert the NOR with
 this program.
 
@@ -39,7 +39,7 @@ this program.
 
 When the PS5 Slim's **Realtek RTD2175P** HDMI chip dies and no replacement
 can be found, an **MN864739** (Nuvoton/Panasonic) can take its place with the
-**[Tech MeoW Interposer](https://techmeow.app/ps5-hdmi-tool/en/)**. But the
+**[Interposer Tech MeoW](https://techmeow.app/ps5-hdmi-tool/en/)**. But the
 factory NOR only talks to the Realtek: without the conversion, the console
 gives no video with the new chip.
 
@@ -77,9 +77,9 @@ Check that every interposer point has continuity, as shown in the schematic:
 In the program, the **"Points map"** button opens the PDF in the screen
 language.
 
-## 🔧 Tech MeoW Interposer
+## 🔧 Interposer Tech MeoW
 
-The physical chip swap is done with the Tech MeoW Interposer, a board made to
+The physical chip swap is done with the Interposer Tech MeoW, a board made to
 fit the MN864739 in place of the RTD2175P.
 
 - 🌐 **[See the interposer on our website](https://techmeow.app/ps5-hdmi-tool/en/)**

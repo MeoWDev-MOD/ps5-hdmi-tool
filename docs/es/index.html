@@ -52,10 +52,10 @@
     {
       "@type": "SoftwareApplication",
       "name": "PS5 HDMI Tool",
-      "description": "Programa gratuito que lee, graba y convierte la NOR de placas PS5 Slim para cambiar el chip HDMI Realtek RTD2175P por el Nuvoton/Panasonic MN864739, con el lector CH341A.",
+      "description": "Programa gratuito y portátil para Windows que convierte el archivo de la NOR de placas PS5 Slim para cambiar el chip HDMI Realtek RTD2175P por el Nuvoton/Panasonic MN864739.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows",
-      "softwareVersion": "1.0.20",
+      "softwareVersion": "1.1.0",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -73,12 +73,21 @@
       "inLanguage": [
         "pt-BR",
         "en",
-        "es"
+        "es",
+        "ru"
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "El PS5 enciende, pasa a la luz blanca y no da imagen. ¿Puede ser el Realtek?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede ser. El PS5 enciende, prende la luz azul, pasa a la luz blanca y no da imagen; el técnico cambia el conector HDMI y sigue sin imagen. Si la placa tiene el chip HDMI Realtek RTD2175P, este es el síntoma clásico de que puede ser el principal causante de la falla. La solución es quitar el Realtek y aplicar la Interposer Tech MeoW con un chip Nuvoton o Panasonic."
+          }
+        },
         {
           "@type": "Question",
           "name": "¿Qué es una interposer de PS5?",
@@ -108,7 +117,7 @@
           "name": "¿Hay que modificar la NOR después de cambiar el chip?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. La placa que sale de fábrica con Realtek solo se comunica con el Realtek. PS5 HDMI Tool modifica la NOR con el lector CH341A para que la consola reconozca el Nuvoton o el Panasonic."
+            "text": "Sí. La placa que sale de fábrica con Realtek solo funciona con el Realtek. Lee la NOR con tu programador y convierte el archivo en PS5 HDMI Tool para que la consola reconozca el Nuvoton o el Panasonic."
           }
         },
         {
@@ -124,7 +133,7 @@
           "name": "¿Cuánto cuesta el chip HDMI del PS5?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. El precio de la interposer está en nuestras tiendas de Mercado Livre y Shopee (Brasil)."
+            "text": "Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. Fuera de Brasil, vendemos la interposer directo por WhatsApp, con pedido mínimo de 50 piezas."
           }
         },
         {
@@ -156,7 +165,7 @@
           "name": "El PS5 quedó sin video después del cambio. ¿Qué revisar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se queda en la pantalla azul de verificación, confirma que el programa mostró el checksum de la conversión como resuelto."
+            "text": "Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se traba en la pantalla azul de verificación, revisa que hayas grabado el archivo convertido, con _NUVOTON o _PANASONIC en el nombre, y no el respaldo original."
           }
         }
       ]
@@ -222,7 +231,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 <canvas id="fxBg" aria-hidden="true"></canvas>
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="../img/icon-192.png" width="38" height="38" alt=""><span>PS5 HDMI Tool</span></a>
-  <nav class="links" aria-label="Secciones"><a href="#interposer">Interposer</a><a href="#como-funciona">Cómo funciona</a><a href="#programa">Programa</a><a href="#instalacao">Instalación</a><a href="#comprar">Comprar</a><a href="#faq">Preguntas</a></nav>
+  <nav class="links" aria-label="Secciones"><a href="#interposer">Interposer</a><a href="#como-funciona">Cómo funciona</a><a href="#mapa">Mapa de puntos</a><a href="#programa">Programa</a><a href="#instalacao">Instalación</a><a href="#comprar">Comprar</a><a href="#faq">Preguntas</a></nav>
   <!--i18n:menu--><div class="i18n-menu" data-i18n-menu><button type="button" class="i18n-btn" aria-haspopup="true" aria-expanded="false" aria-label="Idioma: Español" title="Idioma"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9s1.3-6.2 3.9-9z"/></svg><span>ES</span></button><ul class="i18n-lista" hidden><li><a href="../" hreflang="pt-BR" lang="pt-BR" data-lang="pt"><b>PT</b>Português</a></li><li><a href="../en/" hreflang="en" lang="en" data-lang="en"><b>EN</b>English</a></li><li><a href="./" hreflang="es" lang="es" data-lang="es" aria-current="true"><b>ES</b>Español</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><b>RU</b>Русский</a></li></ul></div><!--/i18n:menu-->
   <button class="iconbtn" id="themeBtn" aria-label="Cambiar entre claro y oscuro" title="Cambiar entre claro y oscuro">
     <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -237,7 +246,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 <main class="wrap">
   <section class="webcta" aria-label="Programa gratis">
     <div class="selo" aria-hidden="true"><img src="../img/logo-gato-tech-meow.webp" width="487" height="504" alt=""></div>
-    <div><span class="kick">Gratis, sin instalar nada</span><strong class="webtit">Convierte la NOR con PS5 HDMI Tool</strong><p>Lee, respalda y convierte la NOR del PS5 Slim con el lector CH341A.</p></div>
+    <div><span class="kick">Gratis, sin instalar nada</span><strong class="webtit">Convierte la NOR con PS5 HDMI Tool</strong><p>Lee la NOR con tu programador, convierte el archivo aquí y grábalo de vuelta.</p></div>
     <a class="b p magnetic" style="min-height:56px;font-size:17px;padding-inline:26px" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><svg class="i"><use href="#i-down"/></svg><span>Descargar para Windows</span></a>
   </section>
 
@@ -247,9 +256,12 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <h1>Interposer PS5: cambia el <span class="grad">chip HDMI de R$ 1.700</span> por uno de R$ 80.</h1>
       <p class="lead">La Interposer Tech MeoW pone el Nuvoton/Panasonic MN864739 en la placa que exige el Realtek RTD2175P. Flex transparente, regulador de 1,8 V ya soldado y ningún cable en la placa. La NOR la conviertes gratis con nuestro programa.</p>
       <div class="cta">
-        <a class="b loja magnetic" style="min-height:54px;font-size:17px" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar en Mercado Livre</a>
-        <a class="b loja magnetic" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar en Shopee</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar en Mercado Livre</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar en Shopee</a>
+        <a class="b wa magnetic so-intl" style="min-height:54px;font-size:17px" href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20comprar%20la%20interposer%20directo%20con%20ustedes%20(pedido%20m%C3%ADnimo%20de%2050%20piezas)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar directo por WhatsApp</a>
+        <a class="b magnetic" style="min-height:54px;font-size:17px" href="#mapa">Mapa de puntos (PDF)</a>
       </div>
+      <p class="so-intl minimo">Compra directa con Tech MeoW: pedido mínimo de 50 piezas.</p>
       <ul class="chips">
         <li><svg class="i"><use href="#i-check"/></svg>Flex transparente</li>
         <li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V soldado</li>
@@ -263,6 +275,20 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
         <canvas id="hero3d" aria-label="Modelo 3D de la interposer. Arrastra para girar."></canvas>
       </div>
       <p class="caption">Modelo 3D hecho a partir del diseño real de la pieza. Arrastra para girar y ver las dos caras.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="sintoma">
+    <div class="h"><span class="kick">Síntoma clásico</span><h2>¿El PS5 enciende, pasa a la luz blanca y no da imagen?</h2><p>El PS5 enciende, prende la luz azul, pasa a la luz blanca, pero no da imagen. El técnico cambia el conector HDMI y, aun así, sigue sin imagen.</p></div>
+    <div class="card spot sintoma">
+      <ol class="sinais">
+        <li><i class="led azul" aria-hidden="true"></i><span>Enciende con la luz azul</span></li>
+        <li><i class="led branca" aria-hidden="true"></i><span>Pasa a la luz blanca</span></li>
+        <li><i class="led tela" aria-hidden="true"></i><span>No da imagen</span></li>
+        <li><i class="led tela" aria-hidden="true"></i><span>Cambió el conector HDMI y nada</span></li>
+      </ol>
+      <p>Si la placa tiene el chip HDMI <b>Realtek RTD2175P</b>, este es el síntoma clásico de que puede ser el principal causante de la falla. La solución es quitar el Realtek y aplicar la <b>Interposer Tech MeoW</b> con un chip <b>Nuvoton</b> o <b>Panasonic</b>.</p>
+      <div class="cta" style="margin-top:14px"><a class="b arrow" href="#como-funciona"><span>Ver cómo funciona el cambio</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
     </div>
   </section>
 
@@ -291,7 +317,25 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
         <article class="card passo"><span class="nro">2</span><h3>La interposer toma su lugar</h3><p>El flex transparente deja ver los pads de la placa por debajo: alineas mirando, sin adivinar. La cara de abajo tiene el pinout del RTD2175P, y los agujeritos permiten soldar por capilaridad con el cautín.</p><img src="../img/interposer-ps5-flex-transparente-na-placa.webp" width="1000" height="1333" loading="lazy" alt="Foto real de la interposer flex sobre la placa del PS5, con la placa visible a través de ella"></article>
         <article class="card passo"><span class="nro">3</span><h3>El MN864739 va encima</h3><p>El chip Nuvoton o Panasonic, de R$ 80 en promedio, se suelda en la cara de arriba. La flecha y el triángulo de la serigrafía muestran la orientación y el pin 1.</p><img src="../img/ci-hdmi-nuvoton-mn864739-soldado-na-interposer.webp" width="960" height="1280" loading="lazy" alt="Foto real del chip HDMI Nuvoton MN864739 soldado sobre la interposer en la placa del PS5"></article>
         <article class="card passo"><span class="nro">4</span><h3>El regulador resuelve el voltaje</h3><p>El PMIC del Realtek, el cuadradito al lado del chip, entrega 3,3 V y 0,9 V. El Nuvoton usa 0,9 V y 1,8 V. La interposer toma los 3,3 V de un pin del Realtek y los lleva al pin 1 del regulador U1, ya soldado en la pieza. El pin 2 es GND, el pin 3 (EN) recibe los 0,9 V, y la salida de 1,8 V alimenta el chip nuevo. Sin sacar cables del PMIC del CXD y sin sobrecargar ese circuito.</p><img src="../img/interposer-ps5-tech-meow.webp" width="773" height="1110" loading="lazy" alt="Interposer con el regulador de 1,8 V U1 soldado en la esquina"></article>
-        <article class="card passo"><span class="nro">5</span><h3>PS5 HDMI Tool convierte la NOR</h3><p>La placa solo se comunica con el chip que indica la NOR. El programa, gratis, modifica la NOR con el lector CH341A para que el PS5 reconozca el chip nuevo. Graba, enciende y el video vuelve.</p><img src="../img/ps5-hdmi-tool-tela-do-programa-es.webp" width="1022" height="552" loading="lazy" alt="Pantalla de PS5 HDMI Tool con la opción de grabar la NOR configurada para Nuvoton"></article>
+        <article class="card passo"><span class="nro">5</span><h3>PS5 HDMI Tool convierte la NOR</h3><p>La placa solo funciona con el chip que indica la NOR. Lee la NOR con tu programador y convierte el archivo en el programa, gratis, para que el PS5 reconozca el chip nuevo. Grábala, enciende y vuelve la imagen.</p><img src="../img/ps5-hdmi-tool-tela-do-programa-es.webp" width="1120" height="760" loading="lazy" alt="Pantalla de PS5 HDMI Tool con una NOR de PS5 abierta, lista para convertir a Nuvoton o Panasonic"></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="mapa">
+    <div class="h"><span class="kick">Mapa de puntos · PDF gratis</span><h2>Todos los puntos para medir, antes y después de la interposer</h2><p>Antes de tocar la NOR, comprueba que todos los puntos de la interposer tengan continuidad, según el esquema. El mapa tiene 10 páginas, con fotos en alta resolución y el código de colores de cada señal.</p></div>
+    <div class="mapa">
+      <div class="paginas"><a href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-01-es.webp" width="800" height="565" loading="lazy" alt="Portada del mapa de puntos de la Interposer Tech MeoW"></a><a href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-03-es.webp" width="800" height="565" loading="lazy" alt="Página del código de colores de las señales del chip HDMI"></a><a href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-07-es.webp" width="800" height="565" loading="lazy" alt="Página con el zoom de los pines del MN864739 en la interposer"></a><a href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener"><img src="../img/mapa-de-pontos-pagina-09-es.webp" width="800" height="565" loading="lazy" alt="Página del regulador de 1,8 V de la interposer"></a></div>
+      <div>
+        <ul class="lista">
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Las señales explicadas.</b> Alimentación, clock, datos, I2C, reset y avisos, con qué medir en el banco.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Código de colores.</b> Cada señal con su color, igual en las fotos de las dos placas.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Placa sin y con la interposer.</b> Los puntos de prueba en las fotos, con zoom en los pads del Realtek y en los pines del MN864739.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Diseño de la interposer.</b> Las pistas de las dos caras de la pieza.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span><b>Regulador de 1,8 V.</b> Cómo la interposer genera la tensión del MN864739 y qué medir en cada pin.</span></li>
+        </ul>
+        <div class="cta" style="margin-top:18px"><a class="b p magnetic" href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#i-down"/></svg>Abrir el mapa de puntos (PDF)</a></div>
+        <p class="minimo">En portugués, inglés, español y ruso. El programa también abre el mapa con el botón "Mapa de puntos".</p>
       </div>
     </div>
   </section>
@@ -338,23 +382,23 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   </section>
 
   <section class="sec" id="programa">
-    <div class="h"><span class="kick">El programa</span><h2>PS5 HDMI Tool: la NOR convertida gratis</h2><p>La interposer resuelve la parte física. La parte de la NOR la hace nuestro programa, gratuito y de código abierto, hecho para el banco de trabajo.</p></div>
+    <div class="h"><span class="kick">El programa</span><h2>PS5 HDMI Tool: la NOR convertida gratis</h2><p>La interposer resuelve la parte física. La parte de la NOR es con nuestro programa, gratuito y portátil, hecho para el banco de trabajo.</p></div>
     <div class="programa">
-      <img class="janela" src="../img/ps5-hdmi-tool-tela-do-programa-es.webp" width="1022" height="552" loading="lazy" alt="Pantalla de PS5 HDMI Tool: detectar el lector CH341A, leer la NOR, aplicar el parche para Nuvoton y grabar la NOR">
+      <img class="janela" src="../img/ps5-hdmi-tool-tela-do-programa-es.webp" width="1120" height="760" loading="lazy" alt="Pantalla de PS5 HDMI Tool: NOR de PS5 confirmada, datos de la placa y los botones para convertir a Nuvoton, Panasonic o Realtek">
       <ul class="lista">
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Lee y verifica.</b> Lee la NOR dos veces, compara byte a byte y solo guarda el respaldo si coincide.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Convierte en los dos sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, con vista previa antes de grabar.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Graba con confirmación.</b> Verifica, borra, graba y comprueba, con el progreso en pantalla.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Analiza archivos .bin.</b> Muestra el chip HDMI, la MAC y los datos de la placa, incluso sin placa conectada.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Además incluye</b> lector UART, prueba de control e interfaz en portugués, inglés y español.</span></li>
-        <li><svg class="i"><use href="#i-check"/></svg><span><b>Un solo archivo.</b> Solo hay que abrirlo en Windows. Si falta el driver del CH341A, el programa avisa y lo instala.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Revisa el archivo.</b> Tamaño, firma y los dos checksums de la NOR, con el chip HDMI, el modelo, los números de serie y la MAC en pantalla.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Convierte en los dos sentidos.</b> Realtek ⇄ Nuvoton/Panasonic, sin tocar los datos de la consola. El archivo original nunca se modifica.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Funciona con tu programador.</b> Lee la NOR con el CH341A y su programa, conviértela aquí y grábala de vuelta.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Mapa de puntos en el programa.</b> Un botón abre el PDF de la interposer para comprobar la continuidad antes de tocar la NOR.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>En cuatro idiomas.</b> Portugués, inglés, español y ruso.</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span><b>Un solo archivo.</b> Solo descargar y abrir en Windows, sin instalar. Avisa cuando sale una versión nueva.</span></li>
       </ul>
     </div>
     <div class="cta" style="margin-top:18px">
       <a class="b p magnetic" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><svg class="i"><use href="#i-down"/></svg>Descargar el programa (.exe)</a>
-      <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener"><span>Ver el código en GitHub</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener"><span>Ver en GitHub</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
     </div>
-    <p class="aviso"><b>Antes de grabar la placa de un cliente:</b> revisa en el registro si el checksum de la conversión salió como resuelto. Si el programa avisa que no se resolvió, úsalo solo en una placa de banco.</p>
+    <p class="aviso"><b>Antes de grabar en la placa de un cliente:</b> guarda la lectura original de la NOR. Si la consola quedó sin imagen con una versión anterior a la 1.1.0, convierte de nuevo a partir de esa lectura original.</p>
   </section>
 
   <aside class="ad hidden" id="adSlotPrograma" aria-label="Publicidad"><span class="adtag">Publicidad</span><div class="midia" id="adMediaPrograma"></div></aside>
@@ -363,11 +407,11 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <div class="h"><span class="kick">Instalación</span><h2>Cómo instalar la interposer en el PS5 Slim</h2><p>El resumen del proceso. El paso a paso completo, con fotos y la ubicación del chip HDMI, está en la guía.</p></div>
     <ol class="steps">
       <li class="card"><h3>Respaldo de la NOR</h3><p>Con el CH341A, lee la NOR antes de acercar el cautín.</p></li>
-      <li class="card"><h3>Genera la conversión</h3><p>En el programa, elige nuvoton y aplica el parche para generar el archivo. Todavía no grabes.</p></li>
+      <li class="card"><h3>Genera la conversión</h3><p>Abre la lectura en el programa y conviértela a Nuvoton o Panasonic. Todavía no grabes.</p></li>
       <li class="card"><h3>Retira el RTD2175P</h3><p>Con flux y aire caliente, retira el chip y limpia los pads.</p></li>
       <li class="card"><h3>Suelda la interposer</h3><p>Pasta de 183 °C, alinea el pin 1 mirando a través del flex y haz la refusión.</p></li>
       <li class="card"><h3>Suelda el MN864739</h3><p>En la cara de arriba, respetando la flecha de la serigrafía.</p></li>
-      <li class="card"><h3>Inspecciona</h3><p>Lupa o microscopio y multímetro, antes de energizar.</p></li>
+      <li class="card"><h3>Inspecciona</h3><p>Lupa o microscopio y multímetro: comprueba la continuidad con el mapa de puntos antes de energizar.</p></li>
       <li class="card"><h3>Graba y prueba</h3><p>Graba el archivo convertido, enciende y prueba el video.</p></li>
       <li class="card semnro" style="display:flex;flex-direction:column;justify-content:center;gap:10px"><h3 style="margin:0">¿Quieres el paso a paso?</h3><a class="b arrow" href="guia/"><span>Abrir la guía completa</span><span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a><a class="b" href="../pdf/mapa-de-pontos-interposer-es.pdf" target="_blank" rel="noopener">Mapa de puntos (PDF)</a></li>
     </ol>
@@ -382,13 +426,16 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   </section>
 
   <section class="sec" id="comprar">
-    <div class="h"><span class="kick">Comprar</span><h2>La pieza en las tiendas, el programa gratis</h2></div>
+    <div class="h"><span class="kick">Comprar</span><h2>La pieza directo con nosotros, el programa gratis</h2></div>
     <div class="prices">
-      <article class="card price best spot"><span class="tag">Interposer Tech MeoW</span><div class="val">Mira el precio <small>en las tiendas</small></div><p>Venta en Mercado Livre y Shopee (Brasil).</p>
+      <article class="card price best spot so-pt"><span class="tag">Interposer Tech MeoW</span><div class="val">Mira el precio <small>en las tiendas</small></div><p>Venta en Mercado Livre y Shopee (Brasil).</p>
         <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, con los dos pinouts</li><li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V y capacitores montados</li><li><svg class="i"><use href="#i-check"/></svg>Para el MN864739, Nuvoton o Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Revisa en la tienda si el chip viene incluido</li></ul>
         <div class="cta"><a class="b loja" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a><a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a></div></article>
+      <article class="card price best spot so-intl"><span class="tag">Interposer Tech MeoW</span><div class="val">Compra directa <small>por WhatsApp</small></div><p>Vendemos directo desde Tech MeoW, con pedido mínimo de 50 piezas.</p>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, con los dos pinouts</li><li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V y capacitores montados</li><li><svg class="i"><use href="#i-check"/></svg>Para el MN864739, Nuvoton o Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Pedido mínimo de 50 piezas</li></ul>
+        <div class="cta"><a class="b wa" href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20comprar%20la%20interposer%20directo%20con%20ustedes%20(pedido%20m%C3%ADnimo%20de%2050%20piezas)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Escríbenos por WhatsApp</a></div></article>
       <article class="card price spot"><span class="tag alt">PS5 HDMI Tool</span><div class="val">Gratis</div><p>Sin registro y sin instalación.</p>
-        <ul><li><svg class="i"><use href="#i-check"/></svg>Lectura, respaldo, conversión y grabación de la NOR</li><li><svg class="i"><use href="#i-check"/></svg>Funciona con el lector CH341A, en Windows</li><li><svg class="i"><use href="#i-check"/></svg>Avisa cuando sale una versión nueva</li></ul>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Conversión de la NOR en los dos sentidos</li><li><svg class="i"><use href="#i-check"/></svg>Portátil, para Windows: solo abrir</li><li><svg class="i"><use href="#i-check"/></svg>Avisa cuando sale una versión nueva</li></ul>
         <a class="b arrow" href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool/releases/latest/download/PS5_HDMI_Tool.exe"><span>Descargar el programa</span><span class="ar"><svg class="i"><use href="#i-down"/></svg></span></a></article>
     </div>
   </section>
@@ -396,16 +443,17 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   <section class="sec" id="faq">
     <div class="h"><span class="kick">Preguntas</span><h2>Preguntas frecuentes sobre el chip HDMI del PS5</h2></div>
     <div class="faq">
+      <details><summary>El PS5 enciende, pasa a la luz blanca y no da imagen. ¿Puede ser el Realtek?</summary><p>Puede ser. El PS5 enciende, prende la luz azul, pasa a la luz blanca y no da imagen; el técnico cambia el conector HDMI y sigue sin imagen. Si la placa tiene el chip HDMI Realtek RTD2175P, este es el síntoma clásico de que puede ser el principal causante de la falla. La solución es quitar el Realtek y aplicar la Interposer Tech MeoW con un chip Nuvoton o Panasonic.</p></details>
       <details><summary>¿Qué es una interposer de PS5?</summary><p>Es una placa adaptadora delgada que va entre la placa madre y el chip HDMI. La Interposer Tech MeoW se suelda en los pads del Realtek RTD2175P por la cara de abajo y recibe el Nuvoton/Panasonic MN864739 en la cara de arriba.</p></details>
       <details><summary>¿Cómo saber si mi PS5 usa el chip HDMI Realtek?</summary><p>Revisa la marca del chip entre la APU y el conector HDMI: debe decir RTD2175P. No confíes solo en la posición, sobre todo en una placa que ya fue retrabajada. PS5 HDMI Tool también muestra el chip HDMI configurado en la NOR.</p></details>
       <details><summary>¿En qué PS5 funciona la interposer?</summary><p>La pieza y el programa se hicieron para placas de PS5 Slim que usan el chip HDMI Realtek RTD2175P.</p></details>
-      <details><summary>¿Hay que modificar la NOR después de cambiar el chip?</summary><p>Sí. La placa que sale de fábrica con Realtek solo se comunica con el Realtek. PS5 HDMI Tool modifica la NOR con el lector CH341A para que la consola reconozca el Nuvoton o el Panasonic.</p></details>
+      <details><summary>¿Hay que modificar la NOR después de cambiar el chip?</summary><p>Sí. La placa que sale de fábrica con Realtek solo funciona con el Realtek. Lee la NOR con tu programador y convierte el archivo en PS5 HDMI Tool para que la consola reconozca el Nuvoton o el Panasonic.</p></details>
       <details><summary>¿Sirven los chips Nuvoton y Panasonic?</summary><p>Sí. Los dos son el mismo MN864739, vendido con las dos marcas en el mercado de repuestos.</p></details>
-      <details><summary>¿Cuánto cuesta el chip HDMI del PS5?</summary><p>Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. El precio de la interposer está en nuestras tiendas de Mercado Livre y Shopee (Brasil).</p></details>
+      <details><summary>¿Cuánto cuesta el chip HDMI del PS5?</summary><p>Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. Fuera de Brasil, vendemos la interposer directo por WhatsApp, con pedido mínimo de 50 piezas.</p></details>
       <details><summary>¿Hay que soldar cables en la placa?</summary><p>No. El regulador U1, ya soldado en la pieza, aprovecha los 3,3 V del punto del Realtek y entrega los 1,8 V que necesita el MN864739.</p></details>
       <details><summary>¿Qué equipo necesito?</summary><p>Lector CH341A, estación de aire caliente, cautín de precisión, flux, pasta para soldar de baja temperatura, multímetro y microscopio o lupa.</p></details>
       <details><summary>¿Se puede hacer sin experiencia en microsoldadura?</summary><p>No lo recomendamos. El servicio es para técnicos con experiencia en microsoldadura y grabación de NOR. Hecho sin preparación, puede causar la pérdida total de la placa madre.</p></details>
-      <details><summary>El PS5 quedó sin video después del cambio. ¿Qué revisar?</summary><p>Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se queda en la pantalla azul de verificación, confirma que el programa mostró el checksum de la conversión como resuelto.</p></details>
+      <details><summary>El PS5 quedó sin video después del cambio. ¿Qué revisar?</summary><p>Si la consola enciende normalmente, sospecha primero de la soldadura: pin frío, puente o chip desplazado. Si se traba en la pantalla azul de verificación, revisa que hayas grabado el archivo convertido, con _NUVOTON o _PANASONIC en el nombre, y no el respaldo original.</p></details>
     </div>
   </section>
 
@@ -415,8 +463,9 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <h2>¿Tienes un PS5 sin video parado en el banco?</h2>
     <p style="margin-bottom:18px">Compra la interposer, descarga el programa gratis y termina la reparación. ¿Tienes un taller, una tienda o un canal? Habla con nosotros sobre alianzas.</p>
     <div class="cta">
-      <a class="b loja magnetic" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a>
-      <a class="b loja magnetic" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a>
+      <a class="b loja magnetic so-pt" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a>
+      <a class="b loja magnetic so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a>
+      <a class="b wa magnetic so-intl" href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20comprar%20la%20interposer%20directo%20con%20ustedes%20(pedido%20m%C3%ADnimo%20de%2050%20piezas)." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar directo por WhatsApp</a>
       <a class="b wa" href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20hablar%20sobre%20una%20alianza." target="_blank" rel="noopener">WhatsApp · alianzas</a>
     </div>
   </div></section>
@@ -439,7 +488,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <a href="https://www.instagram.com/tech_meow.oficial" target="_blank" rel="noopener" aria-label="Instagram de Tech MeoW"><svg><use href="#s-ig"/></svg></a>
       <a href="https://www.youtube.com/@techmeow" target="_blank" rel="noopener" aria-label="YouTube de Tech MeoW"><svg><use href="#s-yt"/></svg></a>
       <a href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20hablar%20sobre%20una%20alianza." target="_blank" rel="noopener" aria-label="WhatsApp para alianzas"><svg><use href="#s-wa"/></svg></a>
-      <a href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener" aria-label="Código en GitHub"><svg><use href="#s-gh"/></svg></a>
+      <a href="https://github.com/MeoWDev-MOD/ps5-hdmi-tool" target="_blank" rel="noopener" aria-label="PS5 HDMI Tool en GitHub"><svg><use href="#s-gh"/></svg></a>
     </div>
     WhatsApp: <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">+55 21 96654-7296</a><br>Instagram: <a href="https://www.instagram.com/tech_meow.oficial" target="_blank" rel="noopener">@tech_meow.oficial</a>
   </div>
@@ -449,8 +498,9 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 </div></footer>
 
 <div class="mdl" id="mDl">
-  <a class="b loja" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener">Mercado Livre</a>
-  <a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee</a>
+  <a class="b loja so-pt" href="https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932" target="_blank" rel="noopener">Mercado Livre</a>
+  <a class="b loja so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee</a>
+  <a class="b wa so-intl" href="https://wa.me/5521966547296?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20PS5%20HDMI%20Tool%20y%20quiero%20comprar%20la%20interposer%20directo%20con%20ustedes%20(pedido%20m%C3%ADnimo%20de%2050%20piezas)." target="_blank" rel="noopener">Comprar por WhatsApp</a>
 </div>
 <script defer src="../vendor/gsap.min.js"></script>
 <script defer src="../vendor/ScrollTrigger.min.js"></script>

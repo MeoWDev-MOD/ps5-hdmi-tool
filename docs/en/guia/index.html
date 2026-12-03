@@ -184,17 +184,16 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 
   <h3>1. NOR backup, before anything else</h3>
   <ol>
-    <li>Connect the CH341A to the NOR, still with the original RTD2175P, and open PS5 HDMI Tool on the <strong>CH341A Reader</strong> tab.</li>
-    <li>Click <strong>1. Detect CH341A reader</strong> and then <strong>2. Read NOR</strong>. The program reads twice, compares and saves <code>DUMP1.bin</code> and <code>DUMP2.bin</code>.</li>
-    <li>If the reads do not match, the program warns you and saves nothing: redo the reader contact before going on.</li>
+    <li>Connect the CH341A to the NOR, still with the original RTD2175P, and read the NOR with your programmer's software.</li>
+    <li>Read it twice and compare both files. Keep the read as the console's original backup.</li>
+    <li>If the two reads don't match, redo the reader contact before going on.</li>
   </ol>
 
   <h3>2. Generate the conversion, still without soldering</h3>
   <ol>
-    <li>Under <strong>3. Apply patch (HDMI chip)</strong>, choose <strong>nuvoton</strong> and click <strong>Apply patch</strong>. This button only prepares the file: it does not write anything to the board yet.</li>
-    <li>The program saves <code>REALTEK_FOR_NUVOTON.bin</code> next to the backup. This is the file you write after the physical swap.</li>
-    <li>Check the log to see whether the checksum came out as resolved. If it came out as not resolved, stop and <a href="https://wa.me/5521966547296" target="_blank" rel="noopener">talk to us</a> before going on with a customer's board.</li>
-    <li><strong>Do not click Write to NOR yet.</strong></li>
+    <li>Open the read in PS5 HDMI Tool. Check that it shows <strong>PS5 NOR confirmed</strong>, the current chip <strong>Realtek RTD2175P</strong> and the checksum as <strong>intact</strong>, and that the data matches the console label.</li>
+    <li>Click <strong>Nuvoton</strong> or <strong>Panasonic</strong>. The program saves the converted file next to the original, with the chip in its name, for example <code>PS5 Slim_NUVOTON.bin</code>. That is the file you write after the physical swap. The original does not change.</li>
+    <li><strong>Don't write the NOR yet.</strong></li>
   </ol>
 
   <h3>3. Remove the RTD2175P</h3>
@@ -228,20 +227,21 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   <ul>
     <li>Look at both solder layers under magnification: board to interposer and interposer to MN864739.</li>
     <li>Test continuity and shorts with the multimeter between neighboring traces and against ground.</li>
+    <li>Check the continuity of every interposer point with the <a href="../../pdf/mapa-de-pontos-interposer-en.pdf" target="_blank" rel="noopener">points map (PDF)</a>.</li>
   </ul>
 
   <h3>7. Write the converted NOR and test</h3>
   <ol>
     <li>Connect the CH341A to the NOR again.</li>
-    <li>In the program, use <strong>Load .bin file to write...</strong> and select the <code>REALTEK_FOR_NUVOTON.bin</code> from step 2. That is the right file, not an old backup.</li>
-    <li>Confirm the write (the program asks for a double confirmation and for you to type the word <code>GRAVAR</code>, the same in every language) and wait for the 4 stages: check, erase, write and verify.</li>
+    <li>In your programmer's software, write the file converted in step 2, for example <code>PS5 Slim_NUVOTON.bin</code>. That is the right file, not the original backup.</li>
+    <li>Erase, write and verify in your programmer's software.</li>
     <li>Power on the board and test the HDMI output.</li>
   </ol>
 
   <h2>Common problems</h2>
   <ul>
     <li><strong>No video, but the console powers on normally:</strong> suspect the soldering first (cold joint, bridge or shifted chip) before touching the NOR again.</li>
-    <li><strong>Hangs on the blue check screen:</strong> make sure the conversion checksum came out as resolved for this board's Wi-Fi revision.</li>
+    <li><strong>Freezes on the blue check screen:</strong> make sure you wrote the converted file, with <code>_NUVOTON</code> or <code>_PANASONIC</code> in its name, and not the original backup. If the conversion was made with a version older than 1.1.0, convert again from the original backup.</li>
     <li><strong>The CH341A does not detect the NOR after soldering:</strong> look for a short or a cold joint on the interposer pads before suspecting the programmer. Flux residue there can affect other lines of the board.</li>
   </ul>
 
