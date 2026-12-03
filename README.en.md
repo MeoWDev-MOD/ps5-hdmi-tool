@@ -10,6 +10,18 @@ Creator: **Jefferson Honorio**
 between the **Realtek RTD2175P** and **Nuvoton/Panasonic MN864739** HDMI
 chips, keeping all of the console's data.
 
+## 🔍 Classic symptom: faulty Realtek
+
+The PS5 **turns on**, shows the **blue light**, goes to the **white light**,
+but gives **no picture**. The technician replaces the HDMI port and there is
+**still no picture**.
+
+If the board has the **Realtek RTD2175P** HDMI chip, this is the classic
+sign that it may be the main cause of the fault. The fix is to remove the
+Realtek, install the **[Tech MeoW Interposer](https://techmeow.app/ps5-hdmi-tool/en/)**
+with a **Nuvoton** or **Panasonic** (MN864739) chip and convert the NOR with
+this program.
+
 ![PS5 HDMI Tool main screen](docs/assets/screenshot-en.png)
 
 ## ⬇️ Download
@@ -105,7 +117,8 @@ uninstall the old version from Windows.
 Uses the Inter font (SIL Open Font License 1.1) and the Pillow library
 (MIT-CMU license).
 
-**Related searches:** PS5 HDMI repair, PS5 Slim no video, PS5 HDMI chip
+**Related searches:** PS5 HDMI repair, PS5 Slim no video, PS5 blue light
+then white light no picture, replaced HDMI port still no picture, PS5 HDMI chip
 swap, Realtek RTD2175P out of stock, replace RTD2175P with MN864739, Nuvoton
 MN864739, Panasonic MN864739, PS5 Slim HDMI interposer, PS5 NOR patch, PS5
 NOR conversion, CH341A programmer PS5.

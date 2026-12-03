@@ -10,6 +10,18 @@ Programa **grátis** para Windows que converte o arquivo da NOR (`.bin`) do
 **PS5 Slim** entre os chips HDMI **Realtek RTD2175P** e
 **Nuvoton/Panasonic MN864739**, mantendo todos os dados do console.
 
+## 🔍 Sintoma clássico: Realtek com defeito
+
+O PS5 **liga**, acende a **luz azul**, passa para a **luz branca**, mas
+**não dá imagem**. O técnico troca o conector HDMI e, mesmo assim,
+**continua sem imagem**.
+
+Se a placa tem o CI HDMI **Realtek RTD2175P**, esse é o sintoma clássico de
+que ele pode ser o principal causador do defeito. A solução é remover o
+Realtek, aplicar o **[Interposer Tech MeoW](https://techmeow.app/ps5-hdmi-tool/)**
+com um chip **Nuvoton** ou **Panasonic** (MN864739) e converter a NOR com
+este programa.
+
 ![Tela principal do PS5 HDMI Tool](docs/assets/screenshot.png)
 
 ## ⬇️ Baixar
@@ -105,7 +117,9 @@ desinstalada pelo Windows.
 Usa a fonte Inter (SIL Open Font License 1.1) e a biblioteca Pillow
 (licença MIT-CMU).
 
-**Busca relacionada:** conserto PS5 HDMI, PS5 Slim sem vídeo, troca de chip
+**Busca relacionada:** conserto PS5 HDMI, PS5 Slim sem vídeo, PS5 liga luz
+azul e depois branca sem imagem, troquei o conector HDMI e continua sem
+imagem, troca de chip
 HDMI PS5, Realtek RTD2175P sem estoque, substituir RTD2175P por MN864739,
 Nuvoton MN864739, Panasonic MN864739, interposer HDMI PS5 Slim, patch de NOR
 PS5, conversão de NOR PS5, gravadora CH341A PS5.
