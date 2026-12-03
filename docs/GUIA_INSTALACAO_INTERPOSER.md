@@ -105,9 +105,9 @@ pra ligar o regulador de 1,8V.
 
 | | Ferramenta/Insumo | Função no processo |
 |---|---|---|
-| <img src="assets/tools/ch341a.png" width="110"> | **Programador CH341A** | Leitura/backup e gravação da NOR SPI da placa-mãe, antes e depois da troca física do CI. |
+| <img src="assets/tools/ch341a.png" width="110"> | **Programador CH341A** (com o programa da própria gravadora) | Leitura/backup e gravação da NOR SPI da placa-mãe, antes e depois da troca física do CI. |
 | — | **Interposer Tech MeoW** (RTD2175P → MN864739) | A peça em si — ver seção acima. |
-| — | **Computador com o PS5 HDMI Tool instalado** | Software que lê, converte (Realtek ⇄ Nuvoton) e grava a NOR via CH341A — ver `README.md` deste repositório para instalação. |
+| — | **Computador com o PS5 HDMI Tool** | Programa portátil (não precisa instalar) que converte o arquivo da NOR (Realtek ⇄ Nuvoton/Panasonic) — ver `README.md` deste repositório para baixar. |
 | <img src="assets/tools/flux-amtech-nc559.png" width="110"> | **Fluxo de solda Amtech NC-559** | Fluxo para remoção do RTD2175P e para a reflow do interposer/MN864739. |
 | <img src="assets/tools/pasta-solda-183c.png" width="110"> | **Pasta de solda 183°C** | Liga de baixa temperatura para fixar o interposer na placa e o MN864739 no interposer sem estressar termicamente os componentes vizinhos. |
 | <img src="assets/tools/estacao-ar-quente-sugon-2020d.png" width="110"> | **Estação de retrabalho a ar quente Sugon 2020D** | Remoção do RTD2175P original e reflow do interposer/chip novo. Perfil de temperatura/vazão conforme sua calibração de bancada. |
@@ -142,25 +142,24 @@ errada é a causa mais comum de "tela azul sem vídeo" depois da conversão.
 
 ### 1. Backup da NOR (antes de tocar em qualquer ferro/ar quente)
 
-1. Conecte o CH341A na NOR da placa (ainda com o RTD2175P original) e abra
-   o **PS5 HDMI Tool**, aba "Leitor CH341A (hardware)".
-2. Clique em **"1. Detectar leitor CH341A"**, depois **"2. Ler NOR"**. O
-   programa lê duas vezes, compara, e salva `DUMP1.bin` + `DUMP2.bin` em
-   `database/backups/<identificador do console>/`.
-3. **Não prossiga para a solda se a leitura não bater** (o programa avisa e
-   não salva nada nesse caso) — refaça o contato do leitor primeiro.
+1. Conecte o CH341A na NOR da placa (ainda com o RTD2175P original) e leia
+   a NOR com o programa da sua gravadora.
+2. Leia **duas vezes** e compare os dois arquivos. Guarde a leitura como
+   backup original do console.
+3. **Não prossiga para a solda se as duas leituras não baterem** — refaça o
+   contato do leitor primeiro.
 
 ### 2. Gerar a conversão (ainda em software, antes da solda)
 
-1. Em **"3. Aplicar patch (chip HDMI)"**, selecione o alvo **nuvoton** e
-   clique em **"Pré-visualizar alterações"**.
-2. Isso salva automaticamente `REALTEK_FOR_NUVOTON.bin` na mesma pasta do
-   backup — é esse arquivo que você vai gravar na placa **depois** da troca
-   física do chip (passo 5). Confira no log se o checksum saiu como
-   "resolvido" (ver `NOTES.md` deste repositório) — se saiu como "NÃO
-   resolvido", pare e consulte o suporte da Tech MeoW antes de prosseguir em
-   placa de cliente.
-3. **Não clique em "Gravar na NOR" ainda.**
+1. Abra o `.bin` lido no **PS5 HDMI Tool**. Confira se ele mostra
+   "NOR de PS5 confirmada", o chip atual **Realtek RTD2175P** e o checksum
+   **íntegro**, e se os dados batem com a etiqueta do console.
+2. Clique em **Nuvoton** (ou **Panasonic**, se for a orientação para a sua
+   placa). O programa salva o arquivo convertido ao lado do original, com o
+   chip no nome (ex.: `PS5 Slim_NUVOTON.bin`) — é esse arquivo que você vai
+   gravar na placa **depois** da troca física do chip (passo 7). O arquivo
+   original não é alterado.
+3. **Não grave a NOR ainda.**
 
 ### 3. Remoção do RTD2175P
 
@@ -197,16 +196,17 @@ errada é a causa mais comum de "tela azul sem vídeo" depois da conversão.
   interposer e interposer↔MN864739).
 - Teste de continuidade/curto com multímetro entre trilhas adjacentes e
   contra o plano de terra, antes de ligar a placa pela primeira vez.
+- Confira a continuidade de **todos os pontos do interposer** conforme o
+  [mapa de pontos (PDF)](https://techmeow.app/ps5-hdmi-tool/pdf/mapa-de-pontos-interposer-pt.pdf).
 
 ### 7. Gravar a NOR convertida e testar
 
 1. Com a placa já montada (ou em bancada controlada), conecte o CH341A
    novamente na NOR.
-2. No PS5 HDMI Tool, use **"Restaurar backup de arquivo..."** e selecione o
-   `REALTEK_FOR_NUVOTON.bin` gerado no passo 2 — **esse arquivo já está
-   convertido, grave ele agora, não um backup antigo**.
-3. Confirme a gravação (o programa pede confirmação dupla + a palavra
-   `GRAVAR`), aguarde as 4 etapas (conferir/apagar/gravar/verificar).
+2. No programa da sua gravadora, grave o arquivo convertido no passo 2
+   (ex.: `PS5 Slim_NUVOTON.bin`) — **esse arquivo já está convertido, grave
+   ele agora, não o backup original**.
+3. Apague, grave e verifique a gravação no programa da gravadora.
 4. Ligue a placa e teste a saída de vídeo HDMI.
 
 ---
@@ -216,9 +216,11 @@ errada é a causa mais comum de "tela azul sem vídeo" depois da conversão.
 - **Sem vídeo, console liga normal:** suspeite primeiro da solda (pino
   frio, ponte, chip deslocado) antes de mexer na NOR de novo — é a causa
   mais comum nesse tipo de conversão.
-- **Console trava na tela de checagem (azul) e não avança:** confira se o
-  checksum da conversão (passo 2) saiu "resolvido" para a revisão de Wi-Fi
-  dessa placa — ver `NOTES.md`. Se não resolveu, essa pode ser a causa.
+- **Console trava na tela de checagem (azul) e não avança:** confira se
+  você gravou o arquivo **convertido** (com `_NUVOTON`/`_PANASONIC` no nome)
+  e não o backup original. Se a conversão foi feita com uma versão do
+  programa anterior à 1.1.0, converta de novo a partir do backup original
+  com a versão nova.
 - **CH341A não detecta a NOR depois da solda:** confira curto/solda fria
   nos pads do interposer antes de suspeitar do programador — o interposer
   fica numa área adjacente à NOR e um resíduo de fluxo/solda ali pode
