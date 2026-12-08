@@ -89,7 +89,7 @@ sob medida para o MN864739 entrar no lugar do RTD2175P.
 ### 🛒 Comprar
 
 - **[Comprar na Shopee](https://shopee.com.br/product/1363007318/54670119610)**
-- **[Comprar no Mercado Livre](https://www.mercadolivre.com.br/interposer-ps5--realtek-rtd2175p--novoton-mn864739/up/MLBU5753776340?pdp_filters=item_id:MLB7912493932)**
+- **[Comprar no Mercado Livre](https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM)**
 
 ## 🌎 Idiomas
 
