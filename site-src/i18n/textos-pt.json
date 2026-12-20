@@ -20,9 +20,9 @@
   "pt": "Interposer PS5: troque o CI HDMI de R$ 1.700 por um de R$ 80"
  },
  {
-  "k": "29315f800a",
+  "k": "a2e46aa1dd",
   "pagina": "index.html",
-  "pt": "Interposer flex transparente, com regulador de 1,8 V já soldado e sem fio na placa. O programa para converter a NOR é grátis."
+  "pt": "Interposer flex transparente, com ou sem o regulador de 1,8 V soldado e sem fio na placa. O programa para converter a NOR é grátis."
  },
  {
   "k": "f91e02daa5",
@@ -95,9 +95,9 @@
   "pt": "Quanto custa o CI HDMI do PS5?"
  },
  {
-  "k": "4b72df7e80",
+  "k": "bad16f0914",
   "pagina": "index.html",
-  "pt": "Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer está nas lojas do Mercado Livre e da Shopee."
+  "pt": "Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer, com ou sem o regulador de 1,8 V, está na Shopee."
  },
  {
   "k": "90fe8946d3",
@@ -105,9 +105,9 @@
   "pt": "Precisa soldar fio na placa?"
  },
  {
-  "k": "d1eb635ee3",
+  "k": "4c0e587577",
   "pagina": "index.html",
-  "pt": "Não. O regulador U1, já soldado na peça, aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739."
+  "pt": "Não. O regulador U1 aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739. Ele vem soldado na versão com regulador; na versão sem, você solda o seu (TI TLV71318PDBVR) nos pads da própria peça."
  },
  {
   "k": "92b4bd7e9e",
@@ -230,19 +230,19 @@
   "pt": "Interposer PS5: troque o <span class=\"grad\">CI HDMI de R$ 1.700</span> por um de R$ 80."
  },
  {
-  "k": "182bc8a343",
+  "k": "be1020ad2d",
   "pagina": "index.html",
-  "pt": "A Interposer Tech MeoW coloca o Nuvoton/Panasonic MN864739 na placa que exige o Realtek RTD2175P. Flex transparente, regulador de 1,8 V já soldado e nenhum fio na placa. A NOR você converte de graça com o nosso programa."
+  "pt": "A Interposer Tech MeoW coloca o Nuvoton/Panasonic MN864739 na placa que exige o Realtek RTD2175P. Flex transparente, nenhum fio na placa e duas versões: com o regulador de 1,8 V já soldado ou sem ele. A NOR você converte de graça com o nosso programa."
  },
  {
-  "k": "32732ce184",
+  "k": "aab5ff3dd0",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar no Mercado Livre"
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar com regulador 1,8 V"
  },
  {
-  "k": "0509d6d27a",
+  "k": "f60a2e7b17",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar na Shopee"
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar sem regulador"
  },
  {
   "k": "2123dd79f1",
@@ -265,9 +265,9 @@
   "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Flex transparente"
  },
  {
-  "k": "8fe7b7eb82",
+  "k": "aeec628ea6",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Regulador de 1,8 V soldado"
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Com ou sem regulador 1,8 V"
  },
  {
   "k": "f0ce48f94c",
@@ -455,9 +455,9 @@
   "pt": "O regulador resolve a tensão"
  },
  {
-  "k": "f42cc663d4",
+  "k": "2ffda553f1",
   "pagina": "index.html",
-  "pt": "O PMIC do Realtek, o quadradinho ao lado do chip, libera 3,3 V e 0,9 V. O Nuvoton usa 0,9 V e 1,8 V. A interposer pega os 3,3 V em um pino do Realtek e leva ao pino 1 do regulador U1, já soldado na peça. O pino 2 é o GND, o pino 3 (EN) recebe os 0,9 V, e a saída de 1,8 V alimenta o chip novo. Sem puxar fio do PMIC do CXD e sem sobrecarregar esse circuito."
+  "pt": "O PMIC do Realtek, o quadradinho ao lado do chip, libera 3,3 V e 0,9 V. O Nuvoton usa 0,9 V e 1,8 V. A interposer pega os 3,3 V em um pino do Realtek e leva ao pino 1 do regulador U1 (já soldado na versão com regulador). O pino 2 é o GND, o pino 3 (EN) recebe os 0,9 V, e a saída de 1,8 V alimenta o chip novo. Sem puxar fio do PMIC do CXD e sem sobrecarregar esse circuito."
  },
  {
   "k": "1424ae7269",
@@ -575,14 +575,14 @@
   "pt": "Dá para ver o outro lado durante o encaixe. Alinhar os pads da interposer com os da placa fica muito mais fácil."
  },
  {
-  "k": "28eb290e8c",
+  "k": "8554f34bcd",
   "pagina": "index.html",
-  "pt": "Regulador de 1,8 V já soldado"
+  "pt": "Regulador de 1,8 V: com ou sem"
  },
  {
-  "k": "e52698bbe1",
+  "k": "c74e6c7b5d",
   "pagina": "index.html",
-  "pt": "O U1 é um TI TLV71318, em SOT-23-5. Aproveita os 3,3 V que já existem no ponto do Realtek e entrega os 1,8 V do MN864739."
+  "pt": "O U1 é um TI TLV71318, em SOT-23-5. Aproveita os 3,3 V que já existem no ponto do Realtek e entrega os 1,8 V do MN864739. Escolha a versão com ele já soldado ou a versão sem, se prefere soldar o seu."
  },
  {
   "k": "bf178ef106",
@@ -985,19 +985,19 @@
   "pt": "<b>Para técnicos.</b> Exige experiência em microssoldagem SMD/QFN e em gravação de NOR SPI. Feito sem preparo, pode causar perda total da placa-mãe, e a modificação anula a garantia de fábrica do console."
  },
  {
-  "k": "26fc7f0336",
+  "k": "9a07b2d48f",
   "pagina": "index.html",
-  "pt": "A peça nas lojas, o programa de graça"
+  "pt": "A peça na Shopee, o programa de graça"
  },
  {
-  "k": "37548945be",
+  "k": "cc8df004f7",
   "pagina": "index.html",
-  "pt": "Veja o preço <small>nas lojas</small>"
+  "pt": "Veja o preço <small>na Shopee</small>"
  },
  {
-  "k": "de8a60ab38",
+  "k": "4a2bf5b0a1",
   "pagina": "index.html",
-  "pt": "Venda pelo Mercado Livre e pela Shopee."
+  "pt": "Venda pela Shopee, em duas versões."
  },
  {
   "k": "3c7d128764",
@@ -1005,9 +1005,9 @@
   "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Flex transparente, com as duas pinagens"
  },
  {
-  "k": "2db00881fc",
+  "k": "5bb5f78775",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Regulador de 1,8 V e capacitores montados"
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Com ou sem o regulador de 1,8 V; capacitores montados"
  },
  {
   "k": "c347eb6d51",
@@ -1020,14 +1020,14 @@
   "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Confira na loja se o chip vem junto"
  },
  {
-  "k": "5f04fcca3d",
+  "k": "1459883b69",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Mercado Livre"
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Com regulador 1,8 V"
  },
  {
-  "k": "23b4a98285",
+  "k": "8b58733567",
   "pagina": "index.html",
-  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Shopee"
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Sem regulador"
  },
  {
   "k": "6f3d59e514",
@@ -1038,6 +1038,11 @@
   "k": "7ed0b1876d",
   "pagina": "index.html",
   "pt": "Vendemos direto da Tech MeoW, com pedido mínimo de 50 peças."
+ },
+ {
+  "k": "0a8c61f4b1",
+  "pagina": "index.html",
+  "pt": "<svg class=\"i\"><use href=\"#i-check\"/></svg>Capacitores montados, sem o regulador de 1,8 V (você solda o TI TLV71318PDBVR)"
  },
  {
   "k": "1f71b81f93",
@@ -1220,14 +1225,14 @@
   "pt": "Gerenciar cookies"
  },
  {
-  "k": "5d44e28604",
+  "k": "b987a7a433",
   "pagina": "index.html",
-  "pt": "Mercado Livre"
+  "pt": "Shopee: com regulador 1,8 V"
  },
  {
-  "k": "25b7ed8097",
+  "k": "b96baad710",
   "pagina": "index.html",
-  "pt": "Shopee"
+  "pt": "Shopee: sem regulador"
  },
  {
   "k": "f008f440ad",
@@ -1775,14 +1780,14 @@
   "pt": "Este procedimento modifica o hardware, anula a garantia de fábrica do console e envolve risco real de dano permanente à placa-mãe se feito de forma incorreta. A peça e esta documentação são oferecidas sem garantia de resultado do serviço, e quem executa responde pelo próprio trabalho. Isso não retira direitos que a lei garante ao consumidor."
  },
  {
-  "k": "cf6451f288",
+  "k": "9b7b3ab18e",
   "pagina": "guia/index.html",
-  "pt": "Comprar no Mercado Livre"
+  "pt": "Comprar com regulador 1,8 V"
  },
  {
-  "k": "dc2148ec24",
+  "k": "e4befff2b2",
   "pagina": "guia/index.html",
-  "pt": "Comprar na Shopee"
+  "pt": "Comprar sem regulador"
  },
  {
   "k": "8fbb10ca27",
@@ -1870,9 +1875,9 @@
   "pt": "Compra da interposer"
  },
  {
-  "k": "779650882c",
+  "k": "ccc875f156",
   "pagina": "termos/index.html",
-  "pt": "A venda acontece no Mercado Livre e na Shopee, com as regras e as proteções de cada loja. Preço, prazo e troca aparecem no anúncio."
+  "pt": "A venda acontece na Shopee, com as regras e as proteções da loja. Preço, prazo e troca aparecem no anúncio."
  },
  {
   "k": "c57f3f41f6",
@@ -2020,9 +2025,9 @@
   "pt": "Serviços usados"
  },
  {
-  "k": "36bafc98e5",
+  "k": "a53499d67b",
   "pagina": "privacidade/index.html",
-  "pt": "O site é hospedado no GitHub Pages. A lista e os arquivos dos anúncios vêm da Vercel e do Supabase. Como em qualquer site, esses serviços recebem seu IP e dados técnicos para entregar o conteúdo. Mercado Livre, Shopee, WhatsApp, Instagram e YouTube só recebem dados se você clicar nos links deles."
+  "pt": "O site é hospedado no GitHub Pages. A lista e os arquivos dos anúncios vêm da Vercel e do Supabase. Como em qualquer site, esses serviços recebem seu IP e dados técnicos para entregar o conteúdo. Shopee, WhatsApp, Instagram e YouTube só recebem dados se você clicar nos links deles."
  },
  {
   "k": "8ea8d5b876",

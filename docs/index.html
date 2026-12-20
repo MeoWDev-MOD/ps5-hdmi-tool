@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PS5 HDMI Tool">
 <meta property="og:title" content="Interposer PS5: troque o CI HDMI de R$ 1.700 por um de R$ 80">
-<meta property="og:description" content="Interposer flex transparente, com regulador de 1,8 V já soldado e sem fio na placa. O programa para converter a NOR é grátis.">
+<meta property="og:description" content="Interposer flex transparente, com ou sem o regulador de 1,8 V soldado e sem fio na placa. O programa para converter a NOR é grátis.">
 <meta property="og:image" content="https://techmeow.app/ps5-hdmi-tool/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Interposer PS5: troque o CI HDMI de R$ 1.700 por um de R$ 80">
-<meta name="twitter:description" content="Interposer flex transparente, com regulador de 1,8 V já soldado e sem fio na placa. O programa para converter a NOR é grátis.">
+<meta name="twitter:description" content="Interposer flex transparente, com ou sem o regulador de 1,8 V soldado e sem fio na placa. O programa para converter a NOR é grátis.">
 <meta name="twitter:image" content="https://techmeow.app/ps5-hdmi-tool/img/og.jpg">
 <script type="application/ld+json">
 {
@@ -66,8 +66,8 @@
         { "@type": "Question", "name": "Em qual PS5 a interposer funciona?", "acceptedAnswer": { "@type": "Answer", "text": "A peça e o programa foram feitos para placas de PS5 Slim que usam o CI HDMI Realtek RTD2175P." } },
         { "@type": "Question", "name": "Precisa mexer na NOR depois de trocar o chip?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. A placa que sai de fábrica com Realtek só conversa com o Realtek. Leia a NOR com a sua gravadora e converta o arquivo no PS5 HDMI Tool para o console reconhecer o Nuvoton ou Panasonic." } },
         { "@type": "Question", "name": "Serve chip Nuvoton e Panasonic?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Os dois são o mesmo MN864739, com as duas marcas no mercado de reposição." } },
-        { "@type": "Question", "name": "Quanto custa o CI HDMI do PS5?", "acceptedAnswer": { "@type": "Answer", "text": "Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer está nas lojas do Mercado Livre e da Shopee." } },
-        { "@type": "Question", "name": "Precisa soldar fio na placa?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O regulador U1, já soldado na peça, aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739." } },
+        { "@type": "Question", "name": "Quanto custa o CI HDMI do PS5?", "acceptedAnswer": { "@type": "Answer", "text": "Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer, com ou sem o regulador de 1,8 V, está na Shopee." } },
+        { "@type": "Question", "name": "Precisa soldar fio na placa?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O regulador U1 aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739. Ele vem soldado na versão com regulador; na versão sem, você solda o seu (TI TLV71318PDBVR) nos pads da própria peça." } },
         { "@type": "Question", "name": "Que equipamento eu preciso?", "acceptedAnswer": { "@type": "Answer", "text": "Leitor CH341A, estação de ar quente, ferro de precisão, fluxo, pasta de solda de baixa temperatura, multímetro e microscópio ou lupa." } },
         { "@type": "Question", "name": "Dá para fazer sem experiência em microssolda?", "acceptedAnswer": { "@type": "Answer", "text": "Não recomendamos. O serviço é para técnicos com experiência em microssoldagem e gravação de NOR. Feito sem preparo, pode causar perda total da placa-mãe." } },
         { "@type": "Question", "name": "O PS5 ficou sem vídeo depois da troca. O que olhar?", "acceptedAnswer": { "@type": "Answer", "text": "Se o console liga normalmente, suspeite primeiro da solda: pino frio, ponte ou chip deslocado. Se trava na tela azul de checagem, confira se gravou o arquivo convertido, com _NUVOTON ou _PANASONIC no nome, e não o backup original." } }
@@ -157,17 +157,17 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <div>
       <span class="kick">Para técnicos de PS5 Slim</span>
       <h1>Interposer PS5: troque o <span class="grad">CI HDMI de R$ 1.700</span> por um de R$ 80.</h1>
-      <p class="lead">A Interposer Tech MeoW coloca o Nuvoton/Panasonic MN864739 na placa que exige o Realtek RTD2175P. Flex transparente, regulador de 1,8 V já soldado e nenhum fio na placa. A NOR você converte de graça com o nosso programa.</p>
+      <p class="lead">A Interposer Tech MeoW coloca o Nuvoton/Panasonic MN864739 na placa que exige o Realtek RTD2175P. Flex transparente, nenhum fio na placa e duas versões: com o regulador de 1,8 V já soldado ou sem ele. A NOR você converte de graça com o nosso programa.</p>
       <div class="cta">
-        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar no Mercado Livre</a>
-        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar na Shopee</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar com regulador 1,8 V</a>
+        <a class="b loja magnetic so-pt" style="min-height:54px;font-size:17px" href="https://shopee.com.br/product/1363007318/55073338787/" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar sem regulador</a>
         <a class="b wa magnetic so-intl" style="min-height:54px;font-size:17px" href="https://wa.me/5521966547296?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20PS5%20HDMI%20Tool%20e%20quero%20comprar%20a%20interposer%20direto%20com%20voc%C3%AAs%20%28pedido%20m%C3%ADnimo%20de%2050%20pe%C3%A7as%29." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar direto pelo WhatsApp</a>
         <a class="b magnetic" style="min-height:54px;font-size:17px" href="#mapa">Mapa de pontos (PDF)</a>
       </div>
       <p class="so-intl minimo">Compra direta com a Tech MeoW: pedido mínimo de 50 peças.</p>
       <ul class="chips">
         <li><svg class="i"><use href="#i-check"/></svg>Flex transparente</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V soldado</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Com ou sem regulador 1,8 V</li>
         <li><svg class="i"><use href="#i-check"/></svg>Sem fio na placa</li>
         <li><svg class="i"><use href="#i-check"/></svg>Programa grátis</li>
       </ul>
@@ -219,7 +219,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
         <article class="card passo on"><span class="nro">1</span><h3>O Realtek RTD2175P sai da placa</h3><p>Antes de tudo, faça o backup da NOR. Depois remova o CI HDMI original e limpe os pads. É aqui que o reparo costumava travar: a peça nova sai por R$ 1.700.</p><img src="img/placa/realtek-rtd2175p-detalhe-na-placa.webp" width="900" height="1200" loading="lazy" alt="Realtek RTD2175P na placa do PS5 Slim, entre a APU e o conector HDMI"></article>
         <article class="card passo"><span class="nro">2</span><h3>A interposer entra no lugar</h3><p>O flex transparente deixa ver os pads da placa por baixo: você alinha olhando, sem adivinhar. A face de baixo tem a pinagem do RTD2175P, e os furinhos permitem soldar por capilaridade com o ferro.</p><img src="img/interposer-ps5-flex-transparente-na-placa.webp" width="1000" height="1333" loading="lazy" alt="Foto real da interposer flex sobre a placa do PS5, com a placa visível através dela"></article>
         <article class="card passo"><span class="nro">3</span><h3>O MN864739 vai por cima</h3><p>O chip Nuvoton ou Panasonic, de R$ 80 em média, é soldado na face de cima. A seta e o triângulo da serigrafia mostram o sentido e o pino 1.</p><img src="img/ci-hdmi-nuvoton-mn864739-soldado-na-interposer.webp" width="960" height="1280" loading="lazy" alt="Foto real do CI HDMI Nuvoton MN864739 soldado sobre a interposer na placa do PS5"></article>
-        <article class="card passo"><span class="nro">4</span><h3>O regulador resolve a tensão</h3><p>O PMIC do Realtek, o quadradinho ao lado do chip, libera 3,3 V e 0,9 V. O Nuvoton usa 0,9 V e 1,8 V. A interposer pega os 3,3 V em um pino do Realtek e leva ao pino 1 do regulador U1, já soldado na peça. O pino 2 é o GND, o pino 3 (EN) recebe os 0,9 V, e a saída de 1,8 V alimenta o chip novo. Sem puxar fio do PMIC do CXD e sem sobrecarregar esse circuito.</p><img src="img/interposer-ps5-tech-meow.webp" width="773" height="1110" loading="lazy" alt="Interposer com o regulador de 1,8 V U1 soldado no canto"></article>
+        <article class="card passo"><span class="nro">4</span><h3>O regulador resolve a tensão</h3><p>O PMIC do Realtek, o quadradinho ao lado do chip, libera 3,3 V e 0,9 V. O Nuvoton usa 0,9 V e 1,8 V. A interposer pega os 3,3 V em um pino do Realtek e leva ao pino 1 do regulador U1 (já soldado na versão com regulador). O pino 2 é o GND, o pino 3 (EN) recebe os 0,9 V, e a saída de 1,8 V alimenta o chip novo. Sem puxar fio do PMIC do CXD e sem sobrecarregar esse circuito.</p><img src="img/interposer-ps5-tech-meow.webp" width="773" height="1110" loading="lazy" alt="Interposer com o regulador de 1,8 V U1 soldado no canto"></article>
         <article class="card passo"><span class="nro">5</span><h3>O PS5 HDMI Tool converte a NOR</h3><p>A placa só conversa com o chip que a NOR manda. Leia a NOR com a sua gravadora e converta o arquivo no programa, grátis, para o PS5 reconhecer o chip novo. Grave, ligue e o vídeo volta.</p><img src="img/ps5-hdmi-tool-tela-do-programa.webp" width="1120" height="760" loading="lazy" alt="Tela do PS5 HDMI Tool com a NOR de PS5 aberta, pronta para converter para Nuvoton ou Panasonic"></article>
       </div>
     </div>
@@ -249,7 +249,7 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <div class="h"><span class="kick">A peça</span><h2>O que vem na Interposer Tech MeoW</h2><p>Uma placa adaptadora flexível feita para simplificar o reparo de bancada: o técnico solda a peça na placa, solda o chip em cima e pronto.</p></div>
     <div class="bento">
       <article class="card wide spot"><div class="ico"><svg class="i"><use href="#i-eye"/></svg></div><h3>Flex transparente</h3><p>Dá para ver o outro lado durante o encaixe. Alinhar os pads da interposer com os da placa fica muito mais fácil.</p></article>
-      <article class="card wide spot"><div class="ico"><svg class="i"><use href="#i-zap"/></svg></div><h3>Regulador de 1,8 V já soldado</h3><p>O U1 é um TI TLV71318, em SOT-23-5. Aproveita os 3,3 V que já existem no ponto do Realtek e entrega os 1,8 V do MN864739.</p></article>
+      <article class="card wide spot"><div class="ico"><svg class="i"><use href="#i-zap"/></svg></div><h3>Regulador de 1,8 V: com ou sem</h3><p>O U1 é um TI TLV71318, em SOT-23-5. Aproveita os 3,3 V que já existem no ponto do Realtek e entrega os 1,8 V do MN864739. Escolha a versão com ele já soldado ou a versão sem, se prefere soldar o seu.</p></article>
       <article class="card spot"><div class="ico"><svg class="i"><use href="#i-nowire"/></svg></div><h3>Nenhum fio na placa</h3><p>O 1,8 V não sai de outro ponto da placa. Uma sobrecarga no setor de vídeo fica contida na própria peça.</p></article>
       <article class="card spot"><div class="ico"><svg class="i"><use href="#i-power"/></svg></div><h3>Sequência de energia</h3><p>O pino EN do regulador vai na trilha de 0,9 V: o 1,8 V só sobe quando o 0,9 V já está lá.</p></article>
       <article class="card spot"><div class="ico"><svg class="i"><use href="#i-list"/></svg></div><h3>Passivos montados</h3><p>Os capacitores C1 a C7 já vêm na peça. É soldar e seguir.</p></article>
@@ -262,8 +262,8 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <figure class="foto"><img src="img/interposers-ps5-flex-frente-e-verso.webp" width="960" height="1280" loading="lazy" alt="Várias interposers de PS5 mostrando a frente com pinagem MN864739 e o verso com pinagem RTD2175P"><figcaption>Foto real: a peça, frente e verso.</figcaption></figure>
     </div>
     <div class="comprar">
-      <a class="b loja" href="https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar no Mercado Livre</a>
-      <a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar na Shopee</a>
+      <a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar com regulador 1,8 V</a>
+      <a class="b loja" href="https://shopee.com.br/product/1363007318/55073338787/" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar sem regulador</a>
     </div>
   </section>
 
@@ -329,13 +329,13 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
   </section>
 
   <section class="sec" id="comprar">
-    <div class="h"><span class="kick">Comprar</span><h2>A peça nas lojas, o programa de graça</h2></div>
+    <div class="h"><span class="kick">Comprar</span><h2>A peça na Shopee, o programa de graça</h2></div>
     <div class="prices">
-      <article class="card price best spot so-pt"><span class="tag">Interposer Tech MeoW</span><div class="val">Veja o preço <small>nas lojas</small></div><p>Venda pelo Mercado Livre e pela Shopee.</p>
-        <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, com as duas pinagens</li><li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V e capacitores montados</li><li><svg class="i"><use href="#i-check"/></svg>Para o MN864739, Nuvoton ou Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Confira na loja se o chip vem junto</li></ul>
-        <div class="cta"><a class="b loja" href="https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a><a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a></div></article>
+      <article class="card price best spot so-pt"><span class="tag">Interposer Tech MeoW</span><div class="val">Veja o preço <small>na Shopee</small></div><p>Venda pela Shopee, em duas versões.</p>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, com as duas pinagens</li><li><svg class="i"><use href="#i-check"/></svg>Com ou sem o regulador de 1,8 V; capacitores montados</li><li><svg class="i"><use href="#i-check"/></svg>Para o MN864739, Nuvoton ou Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Confira na loja se o chip vem junto</li></ul>
+        <div class="cta"><a class="b loja" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Com regulador 1,8 V</a><a class="b loja" href="https://shopee.com.br/product/1363007318/55073338787/" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Sem regulador</a></div></article>
       <article class="card price best spot so-intl"><span class="tag">Interposer Tech MeoW</span><div class="val">Compra direta <small>pelo WhatsApp</small></div><p>Vendemos direto da Tech MeoW, com pedido mínimo de 50 peças.</p>
-        <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, com as duas pinagens</li><li><svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V e capacitores montados</li><li><svg class="i"><use href="#i-check"/></svg>Para o MN864739, Nuvoton ou Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Pedido mínimo de 50 peças</li></ul>
+        <ul><li><svg class="i"><use href="#i-check"/></svg>Flex transparente, com as duas pinagens</li><li><svg class="i"><use href="#i-check"/></svg>Capacitores montados, sem o regulador de 1,8 V (você solda o TI TLV71318PDBVR)</li><li><svg class="i"><use href="#i-check"/></svg>Para o MN864739, Nuvoton ou Panasonic</li><li><svg class="i"><use href="#i-check"/></svg>Pedido mínimo de 50 peças</li></ul>
         <div class="cta"><a class="b wa" href="https://wa.me/5521966547296?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20PS5%20HDMI%20Tool%20e%20quero%20comprar%20a%20interposer%20direto%20com%20voc%C3%AAs%20%28pedido%20m%C3%ADnimo%20de%2050%20pe%C3%A7as%29." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Falar no WhatsApp</a></div></article>
       <article class="card price spot"><span class="tag alt">PS5 HDMI Tool</span><div class="val">Grátis</div><p>Sem cadastro e sem instalação.</p>
         <ul><li><svg class="i"><use href="#i-check"/></svg>Conversão da NOR nos dois sentidos</li><li><svg class="i"><use href="#i-check"/></svg>Portátil, para Windows: é só abrir</li><li><svg class="i"><use href="#i-check"/></svg>Avisa quando sai versão nova</li></ul>
@@ -352,8 +352,8 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
       <details><summary>Em qual PS5 a interposer funciona?</summary><p>A peça e o programa foram feitos para placas de PS5 Slim que usam o CI HDMI Realtek RTD2175P.</p></details>
       <details><summary>Precisa mexer na NOR depois de trocar o chip?</summary><p>Sim. A placa que sai de fábrica com Realtek só conversa com o Realtek. Leia a NOR com a sua gravadora e converta o arquivo no PS5 HDMI Tool para o console reconhecer o Nuvoton ou Panasonic.</p></details>
       <details><summary>Serve chip Nuvoton e Panasonic?</summary><p>Sim. Os dois são o mesmo MN864739, com as duas marcas no mercado de reposição.</p></details>
-      <details><summary>Quanto custa o CI HDMI do PS5?</summary><p>Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer está nas lojas do Mercado Livre e da Shopee.</p></details>
-      <details><summary>Precisa soldar fio na placa?</summary><p>Não. O regulador U1, já soldado na peça, aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739.</p></details>
+      <details><summary>Quanto custa o CI HDMI do PS5?</summary><p>Como referência, o Realtek RTD2175P sai por cerca de R$ 1.700 só a peça, e o MN864739 por cerca de R$ 80 em média. Os valores mudam conforme o mercado. O preço da interposer, com ou sem o regulador de 1,8 V, está na Shopee.</p></details>
+      <details><summary>Precisa soldar fio na placa?</summary><p>Não. O regulador U1 aproveita os 3,3 V do ponto do Realtek e entrega os 1,8 V do MN864739. Ele vem soldado na versão com regulador; na versão sem, você solda o seu (TI TLV71318PDBVR) nos pads da própria peça.</p></details>
       <details><summary>Que equipamento eu preciso?</summary><p>Leitor CH341A, estação de ar quente, ferro de precisão, fluxo, pasta de solda de baixa temperatura, multímetro e microscópio ou lupa.</p></details>
       <details><summary>Dá para fazer sem experiência em microssolda?</summary><p>Não recomendamos. O serviço é para técnicos com experiência em microssoldagem e gravação de NOR. Feito sem preparo, pode causar perda total da placa-mãe.</p></details>
       <details><summary>O PS5 ficou sem vídeo depois da troca. O que olhar?</summary><p>Se o console liga normalmente, suspeite primeiro da solda: pino frio, ponte ou chip deslocado. Se trava na tela azul de checagem, confira se gravou o arquivo convertido, com _NUVOTON ou _PANASONIC no nome, e não o backup original.</p></details>
@@ -366,8 +366,8 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
     <h2>Tem PS5 sem vídeo parado na bancada?</h2>
     <p style="margin-bottom:18px">Compre a interposer, baixe o programa grátis e feche o reparo. Tem assistência, loja ou canal? Fale com a gente sobre parcerias.</p>
     <div class="cta">
-      <a class="b loja magnetic so-pt" href="https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Mercado Livre</a>
-      <a class="b loja magnetic so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Shopee</a>
+      <a class="b loja magnetic so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Com regulador 1,8 V</a>
+      <a class="b loja magnetic so-pt" href="https://shopee.com.br/product/1363007318/55073338787/" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Sem regulador</a>
       <a class="b wa magnetic so-intl" href="https://wa.me/5521966547296?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20PS5%20HDMI%20Tool%20e%20quero%20comprar%20a%20interposer%20direto%20com%20voc%C3%AAs%20%28pedido%20m%C3%ADnimo%20de%2050%20pe%C3%A7as%29." target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg>Comprar direto pelo WhatsApp</a>
       <a class="b wa" href="https://wa.me/5521966547296?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20PS5%20HDMI%20Tool%20e%20quero%20falar%20sobre%20uma%20parceria." target="_blank" rel="noopener">WhatsApp · parcerias</a>
     </div>
@@ -401,8 +401,8 @@ if(matchMedia("(max-width:600px)").matches){s.classList.add("m");document.body.a
 </div></footer>
 
 <div class="mdl" id="mDl">
-  <a class="b loja so-pt" href="https://produto.mercadolivre.com.br/MLB-7912493932-interposer-ps5-realtek-rtd2175p-novoton-mn864739-_JM" target="_blank" rel="noopener">Mercado Livre</a>
-  <a class="b loja so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee</a>
+  <a class="b loja so-pt" href="https://shopee.com.br/product/1363007318/54670119610" target="_blank" rel="noopener">Shopee: com regulador 1,8 V</a>
+  <a class="b loja so-pt" href="https://shopee.com.br/product/1363007318/55073338787/" target="_blank" rel="noopener">Shopee: sem regulador</a>
   <a class="b wa so-intl" href="https://wa.me/5521966547296?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20PS5%20HDMI%20Tool%20e%20quero%20comprar%20a%20interposer%20direto%20com%20voc%C3%AAs%20%28pedido%20m%C3%ADnimo%20de%2050%20pe%C3%A7as%29." target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
 </div>
 <script defer src="vendor/gsap.min.js"></script>

@@ -7,8 +7,6 @@ Repair the PS5 Slim HDMI chip without paying R$1,700 (BRL) for the Realtek RTD21
 PS5 interposer, PS5 Slim HDMI interposer, PS5 HDMI chip, PS5 HDMI IC, Realtek RTD2175P, Nuvoton MN864739, Panasonic MN864739, PS5 no video, PS5 HDMI repair, PS5 NOR conversion, CH341A PS5
 @@ 8f094f2bb8
 PS5 Interposer: swap the R$1,700 HDMI chip for an R$80 one
-@@ 29315f800a
-Transparent flex interposer with the 1.8 V regulator already soldered and no wires on the board. The program that converts the NOR is free.
 @@ fa2c391cf3
 What is a PS5 interposer?
 @@ 9d7c0562eb
@@ -29,12 +27,8 @@ Do Nuvoton and Panasonic chips both work?
 Yes. Both are the same MN864739, sold under the two brands on the replacement parts market.
 @@ 3642a96c78
 How much does the PS5 HDMI chip cost?
-@@ 4b72df7e80
-As a reference, in Brazil the Realtek RTD2175P costs about R$1,700 for the part alone, and the MN864739 about R$80 on average. Prices change with the market. Outside Brazil, we sell the interposer directly on WhatsApp, with a minimum order of 50 pieces.
 @@ 90fe8946d3
 Do I need to solder wires on the board?
-@@ d1eb635ee3
-No. The U1 regulator, already soldered on the part, takes the 3.3 V from the Realtek pad and delivers the 1.8 V the MN864739 needs.
 @@ 92b4bd7e9e
 What equipment do I need?
 @@ d9e383a4d8
@@ -77,16 +71,8 @@ Download for Windows
 For PS5 Slim technicians
 @@ a804198f08
 PS5 Interposer: swap the <span class="grad">R$1,700 HDMI chip</span> for an R$80 one.
-@@ 182bc8a343
-The Interposer Tech MeoW puts the Nuvoton/Panasonic MN864739 on a board that requires the Realtek RTD2175P. Transparent flex, 1.8 V regulator already soldered and no wires on the board. You convert the NOR for free with our program.
-@@ 32732ce184
-<svg class="i"><use href="#i-cart"/></svg>Buy on Mercado Livre
-@@ 0509d6d27a
-<svg class="i"><use href="#i-cart"/></svg>Buy on Shopee
 @@ f61267df02
 <svg class="i"><use href="#i-check"/></svg>Transparent flex
-@@ 8fe7b7eb82
-<svg class="i"><use href="#i-check"/></svg>1.8 V regulator soldered
 @@ f0ce48f94c
 <svg class="i"><use href="#i-check"/></svg>No wires on the board
 @@ 07649b1fab
@@ -143,8 +129,6 @@ The Nuvoton or Panasonic chip, about R$80, is soldered on the top side. The arro
 Real photo of the Nuvoton MN864739 HDMI chip soldered on the interposer on the PS5 board
 @@ 1843abc0f8
 The regulator handles the voltage
-@@ f42cc663d4
-The Realtek PMIC, the small square next to the chip, provides 3.3 V and 0.9 V. The Nuvoton uses 0.9 V and 1.8 V. The interposer takes the 3.3 V from a Realtek pin and routes it to pin 1 of the U1 regulator, already soldered on the part. Pin 2 is GND, pin 3 (EN) gets the 0.9 V, and the 1.8 V output powers the new chip. No wire pulled from the CXD PMIC and no extra load on that circuit.
 @@ 1424ae7269
 Interposer with the U1 1.8 V regulator soldered in the corner
 @@ 494a8808c0
@@ -159,10 +143,6 @@ A flexible adapter board made to simplify bench repair: the technician solders t
 Transparent flex
 @@ 11f938938a
 You can see the other side while fitting it. Aligning the interposer pads with the board pads becomes much easier.
-@@ 28eb290e8c
-1.8 V regulator already soldered
-@@ e52698bbe1
-U1 is a TI TLV71318 in SOT-23-5. It uses the 3.3 V already present at the Realtek pad and delivers the 1.8 V the MN864739 needs.
 @@ bf178ef106
 No wires on the board
 @@ 21225a4cbf
@@ -309,24 +289,12 @@ Amtech NC-559 solder flux
 <img src="img/ferramentas/pasta-de-solda-183c.webp" width="84" height="84" loading="lazy" alt="183 degree solder paste">183 °C solder paste
 @@ b90c366841
 <b>For technicians.</b> Requires experience in SMD/QFN microsoldering and SPI NOR flashing. Done without preparation, it can destroy the motherboard, and the modification voids the console's factory warranty.
-@@ 26fc7f0336
-The part straight from us, the program for free
-@@ 37548945be
-See the price <small>in the stores</small>
-@@ de8a60ab38
-Sold on Mercado Livre and Shopee (Brazil).
 @@ 3c7d128764
 <svg class="i"><use href="#i-check"/></svg>Transparent flex, with both pinouts
-@@ 2db00881fc
-<svg class="i"><use href="#i-check"/></svg>1.8 V regulator and capacitors mounted
 @@ c347eb6d51
 <svg class="i"><use href="#i-check"/></svg>For the MN864739, Nuvoton or Panasonic
 @@ be3b8fdd6f
 <svg class="i"><use href="#i-check"/></svg>Check in the store whether the chip is included
-@@ 5f04fcca3d
-<svg class="i"><use href="#i-cart"/></svg>Mercado Livre
-@@ 23b4a98285
-<svg class="i"><use href="#i-cart"/></svg>Shopee
 @@ 26f630caad
 Free
 @@ 425c704b68
@@ -389,10 +357,6 @@ Terms of use
 Privacy and cookies
 @@ 68bf44c0db
 Manage cookies
-@@ 5d44e28604
-Mercado Livre
-@@ 25b7ed8097
-Shopee
 @@ 2ef091af39
 How to install the interposer on the PS5 Slim: RTD2175P HDMI chip guide
 @@ 57eae29e2a
@@ -569,10 +533,6 @@ Common problems
 Legal notice
 @@ f5d9050db5
 This procedure modifies the hardware, voids the console's factory warranty and carries a real risk of permanent damage to the motherboard if done incorrectly. The part and this documentation are offered with no guarantee of the repair result, and whoever does the work is responsible for it. This does not remove any rights the law grants to consumers.
-@@ cf6451f288
-Buy on Mercado Livre
-@@ dc2148ec24
-Buy on Shopee
 @@ 8fbb10ca27
 Back to the home page
 @@ 9363325410
@@ -607,8 +567,6 @@ No warranty for the program
 The program is provided as is, with no guarantee that it works on every board, reader or computer. To the extent permitted by law, we are not liable for data loss or other damage caused by its use. This does not remove any rights the law grants to consumers.
 @@ bd0f2a171b
 Buying the interposer
-@@ 779650882c
-Sales take place on Mercado Livre and Shopee, under each store's rules and protections. Price, delivery time and returns are shown in the listing.
 @@ c57f3f41f6
 Ads and links
 @@ e751d565e8
@@ -667,8 +625,6 @@ With your permission, we tell our server when an ad appears or is clicked, in wh
 PS5 HDMI Tool runs on your computer. NOR backups stay on your machine and are not sent to us. The program only checks GitHub to know whether a new version exists.
 @@ 4a4098c42d
 Services used
-@@ 36bafc98e5
-The website is hosted on GitHub Pages. The ad list and ad files come from Vercel and Supabase. As with any website, these services receive your IP and technical data to deliver the content. Mercado Livre, Shopee, WhatsApp, Instagram and YouTube only receive data if you click their links.
 @@ 8ea8d5b876
 Your rights
 @@ 3be64ec2d7
@@ -813,3 +769,49 @@ In your programmer's software, write the file converted in step 2, for example <
 Erase, write and verify in your programmer's software.
 @@ fc4720d9a4
 <strong>Freezes on the blue check screen:</strong> make sure you wrote the converted file, with <code>_NUVOTON</code> or <code>_PANASONIC</code> in its name, and not the original backup. If the conversion was made with a version older than 1.1.0, convert again from the original backup.
+@@ a2e46aa1dd
+Transparent flex interposer, with or without the 1.8 V regulator soldered and no wires on the board. The program that converts the NOR is free.
+@@ bad16f0914
+As a reference, in Brazil the Realtek RTD2175P costs about R$1,700 for the part alone, and the MN864739 about R$80 on average. Prices change with the market. In Brazil, the interposer is sold on Shopee, with or without the 1.8 V regulator. Outside Brazil, we sell it directly on WhatsApp, without the regulator, with a minimum order of 50 pieces.
+@@ 4c0e587577
+No. The U1 regulator takes the 3.3 V from the Realtek pad and delivers the 1.8 V the MN864739 needs. It comes soldered on the version with regulator; on the version without it, you solder your own (TI TLV71318PDBVR) on the part's own pads.
+@@ be1020ad2d
+The Interposer Tech MeoW puts the Nuvoton/Panasonic MN864739 on a board that requires the Realtek RTD2175P. Transparent flex, no wires on the board and two versions: with the 1.8 V regulator already soldered or without it. You convert the NOR for free with our program.
+@@ aab5ff3dd0
+<svg class="i"><use href="#i-cart"/></svg>Buy with 1.8 V regulator
+@@ f60a2e7b17
+<svg class="i"><use href="#i-cart"/></svg>Buy without regulator
+@@ aeec628ea6
+<svg class="i"><use href="#i-check"/></svg>With or without 1.8 V regulator
+@@ 2ffda553f1
+The Realtek PMIC, the small square next to the chip, provides 3.3 V and 0.9 V. The Nuvoton uses 0.9 V and 1.8 V. The interposer takes the 3.3 V from a Realtek pin and routes it to pin 1 of the U1 regulator (already soldered on the version with regulator). Pin 2 is GND, pin 3 (EN) gets the 0.9 V, and the 1.8 V output powers the new chip. No wire pulled from the CXD PMIC and no extra load on that circuit.
+@@ 8554f34bcd
+1.8 V regulator: with or without
+@@ c74e6c7b5d
+U1 is a TI TLV71318 in SOT-23-5. It uses the 3.3 V already present at the Realtek pad and delivers the 1.8 V the MN864739 needs. Choose the version with it already soldered, or the version without it if you prefer to solder your own.
+@@ 9a07b2d48f
+The part straight from us, the program for free
+@@ cc8df004f7
+See the price <small>on Shopee</small>
+@@ 4a2bf5b0a1
+Sold on Shopee (Brazil), in two versions.
+@@ 5bb5f78775
+<svg class="i"><use href="#i-check"/></svg>With or without the 1.8 V regulator; capacitors mounted
+@@ 1459883b69
+<svg class="i"><use href="#i-cart"/></svg>With 1.8 V regulator
+@@ 8b58733567
+<svg class="i"><use href="#i-cart"/></svg>Without regulator
+@@ 0a8c61f4b1
+<svg class="i"><use href="#i-check"/></svg>Capacitors mounted, without the 1.8 V regulator (you solder the TI TLV71318PDBVR)
+@@ b987a7a433
+Shopee: with 1.8 V regulator
+@@ b96baad710
+Shopee: without regulator
+@@ 9b7b3ab18e
+Buy with 1.8 V regulator
+@@ e4befff2b2
+Buy without regulator
+@@ ccc875f156
+Sales take place on Shopee, under the store's rules and protections. Price, delivery time and returns are shown in the listing.
+@@ a53499d67b
+The website is hosted on GitHub Pages. The ad list and ad files come from Vercel and Supabase. As with any website, these services receive your IP and technical data to deliver the content. Shopee, WhatsApp, Instagram and YouTube only receive data if you click their links.

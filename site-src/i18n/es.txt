@@ -7,8 +7,6 @@ Repara el chip HDMI del PS5 Slim sin pagar R$ 1.700 (reales brasileños) por el 
 interposer PS5, interposer HDMI PS5 Slim, chip HDMI PS5, reparación HDMI PS5, Realtek RTD2175P, Nuvoton MN864739, Panasonic MN864739, PS5 sin video, PS5 sin imagen, conversión NOR PS5, CH341A PS5
 @@ 8f094f2bb8
 Interposer PS5: cambia el chip HDMI de R$ 1.700 por uno de R$ 80
-@@ 29315f800a
-Interposer flex transparente, con el regulador de 1,8 V ya soldado y sin cables en la placa. El programa para convertir la NOR es gratis.
 @@ fa2c391cf3
 ¿Qué es una interposer de PS5?
 @@ 9d7c0562eb
@@ -29,12 +27,8 @@ La pieza y el programa se hicieron para placas de PS5 Slim que usan el chip HDMI
 Sí. Los dos son el mismo MN864739, vendido con las dos marcas en el mercado de repuestos.
 @@ 3642a96c78
 ¿Cuánto cuesta el chip HDMI del PS5?
-@@ 4b72df7e80
-Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. Fuera de Brasil, vendemos la interposer directo por WhatsApp, con pedido mínimo de 50 piezas.
 @@ 90fe8946d3
 ¿Hay que soldar cables en la placa?
-@@ d1eb635ee3
-No. El regulador U1, ya soldado en la pieza, aprovecha los 3,3 V del punto del Realtek y entrega los 1,8 V que necesita el MN864739.
 @@ 92b4bd7e9e
 ¿Qué equipo necesito?
 @@ d9e383a4d8
@@ -77,16 +71,8 @@ Descargar para Windows
 Para técnicos de PS5 Slim
 @@ a804198f08
 Interposer PS5: cambia el <span class="grad">chip HDMI de R$ 1.700</span> por uno de R$ 80.
-@@ 182bc8a343
-La Interposer Tech MeoW pone el Nuvoton/Panasonic MN864739 en la placa que exige el Realtek RTD2175P. Flex transparente, regulador de 1,8 V ya soldado y ningún cable en la placa. La NOR la conviertes gratis con nuestro programa.
-@@ 32732ce184
-<svg class="i"><use href="#i-cart"/></svg>Comprar en Mercado Livre
-@@ 0509d6d27a
-<svg class="i"><use href="#i-cart"/></svg>Comprar en Shopee
 @@ f61267df02
 <svg class="i"><use href="#i-check"/></svg>Flex transparente
-@@ 8fe7b7eb82
-<svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V soldado
 @@ f0ce48f94c
 <svg class="i"><use href="#i-check"/></svg>Sin cables en la placa
 @@ 07649b1fab
@@ -143,8 +129,6 @@ El chip Nuvoton o Panasonic, de R$ 80 en promedio, se suelda en la cara de arrib
 Foto real del chip HDMI Nuvoton MN864739 soldado sobre la interposer en la placa del PS5
 @@ 1843abc0f8
 El regulador resuelve el voltaje
-@@ f42cc663d4
-El PMIC del Realtek, el cuadradito al lado del chip, entrega 3,3 V y 0,9 V. El Nuvoton usa 0,9 V y 1,8 V. La interposer toma los 3,3 V de un pin del Realtek y los lleva al pin 1 del regulador U1, ya soldado en la pieza. El pin 2 es GND, el pin 3 (EN) recibe los 0,9 V, y la salida de 1,8 V alimenta el chip nuevo. Sin sacar cables del PMIC del CXD y sin sobrecargar ese circuito.
 @@ 1424ae7269
 Interposer con el regulador de 1,8 V U1 soldado en la esquina
 @@ 494a8808c0
@@ -159,10 +143,6 @@ Una placa adaptadora flexible hecha para simplificar la reparación en el banco:
 Flex transparente
 @@ 11f938938a
 Se ve el otro lado durante el montaje. Alinear los pads de la interposer con los de la placa es mucho más fácil.
-@@ 28eb290e8c
-Regulador de 1,8 V ya soldado
-@@ e52698bbe1
-El U1 es un TI TLV71318 en SOT-23-5. Aprovecha los 3,3 V que ya existen en el punto del Realtek y entrega los 1,8 V del MN864739.
 @@ bf178ef106
 Ningún cable en la placa
 @@ 21225a4cbf
@@ -309,24 +289,12 @@ Pasta para soldar de 183 grados
 <img src="img/ferramentas/pasta-de-solda-183c.webp" width="84" height="84" loading="lazy" alt="Pasta para soldar de 183 grados">Pasta para soldar 183 °C
 @@ b90c366841
 <b>Para técnicos.</b> Exige experiencia en microsoldadura SMD/QFN y en grabación de NOR SPI. Hecho sin preparación, puede causar la pérdida total de la placa madre, y la modificación anula la garantía de fábrica de la consola.
-@@ 26fc7f0336
-La pieza directo con nosotros, el programa gratis
-@@ 37548945be
-Mira el precio <small>en las tiendas</small>
-@@ de8a60ab38
-Venta en Mercado Livre y Shopee (Brasil).
 @@ 3c7d128764
 <svg class="i"><use href="#i-check"/></svg>Flex transparente, con los dos pinouts
-@@ 2db00881fc
-<svg class="i"><use href="#i-check"/></svg>Regulador de 1,8 V y capacitores montados
 @@ c347eb6d51
 <svg class="i"><use href="#i-check"/></svg>Para el MN864739, Nuvoton o Panasonic
 @@ be3b8fdd6f
 <svg class="i"><use href="#i-check"/></svg>Revisa en la tienda si el chip viene incluido
-@@ 5f04fcca3d
-<svg class="i"><use href="#i-cart"/></svg>Mercado Livre
-@@ 23b4a98285
-<svg class="i"><use href="#i-cart"/></svg>Shopee
 @@ 26f630caad
 Gratis
 @@ 425c704b68
@@ -389,10 +357,6 @@ Términos de uso
 Privacidad y cookies
 @@ 68bf44c0db
 Administrar cookies
-@@ 5d44e28604
-Mercado Livre
-@@ 25b7ed8097
-Shopee
 @@ 2ef091af39
 Cómo instalar la interposer en el PS5 Slim: guía del chip HDMI RTD2175P
 @@ 57eae29e2a
@@ -569,10 +533,6 @@ Problemas comunes
 Aviso legal
 @@ f5d9050db5
 Este procedimiento modifica el hardware, anula la garantía de fábrica de la consola e implica un riesgo real de daño permanente a la placa madre si se hace de forma incorrecta. La pieza y esta documentación se ofrecen sin garantía del resultado del servicio, y quien lo ejecuta responde por su propio trabajo. Esto no quita los derechos que la ley garantiza al consumidor.
-@@ cf6451f288
-Comprar en Mercado Livre
-@@ dc2148ec24
-Comprar en Shopee
 @@ 8fbb10ca27
 Volver a la página de inicio
 @@ 9363325410
@@ -607,8 +567,6 @@ Sin garantía del programa
 El programa se ofrece tal como está, sin garantía de que funcione en toda placa, lector o computadora. En la medida permitida por la ley, no respondemos por pérdida de datos ni otros daños causados por el uso. Esto no quita los derechos que la ley garantiza al consumidor.
 @@ bd0f2a171b
 Compra de la interposer
-@@ 779650882c
-La venta se hace en Mercado Livre y en Shopee, con las reglas y las protecciones de cada tienda. Precio, plazo y cambios aparecen en el anuncio.
 @@ c57f3f41f6
 Anuncios y enlaces
 @@ e751d565e8
@@ -667,8 +625,6 @@ Con tu autorización, avisamos a nuestro servidor cuando un anuncio aparece o re
 PS5 HDMI Tool funciona en tu computadora. Los respaldos de la NOR quedan en tu máquina y no se nos envían. El programa solo consulta GitHub para saber si existe una versión nueva.
 @@ 4a4098c42d
 Servicios usados
-@@ 36bafc98e5
-El sitio está alojado en GitHub Pages. La lista y los archivos de los anuncios vienen de Vercel y Supabase. Como en cualquier sitio, estos servicios reciben tu IP y datos técnicos para entregar el contenido. Mercado Livre, Shopee, WhatsApp, Instagram y YouTube solo reciben datos si haces clic en sus enlaces.
 @@ 8ea8d5b876
 Tus derechos
 @@ 3be64ec2d7
@@ -813,3 +769,49 @@ En el programa de tu programador, graba el archivo convertido en el paso 2, por 
 Borra, graba y verifica la grabación en el programa del programador.
 @@ fc4720d9a4
 <strong>Se traba en la pantalla azul de verificación:</strong> revisa que hayas grabado el archivo convertido, con <code>_NUVOTON</code> o <code>_PANASONIC</code> en el nombre, y no el respaldo original. Si la conversión se hizo con una versión anterior a la 1.1.0, convierte de nuevo a partir del respaldo original.
+@@ a2e46aa1dd
+Interposer flex transparente, con o sin el regulador de 1,8 V soldado y sin cables en la placa. El programa para convertir la NOR es gratis.
+@@ bad16f0914
+Como referencia, en Brasil el Realtek RTD2175P cuesta cerca de R$ 1.700 solo la pieza, y el MN864739 cerca de R$ 80 en promedio. Los precios cambian según el mercado. En Brasil, la interposer se vende en Shopee, con o sin el regulador de 1,8 V. Fuera de Brasil, la vendemos directo por WhatsApp, sin el regulador, con pedido mínimo de 50 piezas.
+@@ 4c0e587577
+No. El regulador U1 aprovecha los 3,3 V del punto del Realtek y entrega los 1,8 V que necesita el MN864739. Viene soldado en la versión con regulador; en la versión sin él, sueldas el tuyo (TI TLV71318PDBVR) en los pads de la propia pieza.
+@@ be1020ad2d
+La Interposer Tech MeoW pone el Nuvoton/Panasonic MN864739 en la placa que exige el Realtek RTD2175P. Flex transparente, ningún cable en la placa y dos versiones: con el regulador de 1,8 V ya soldado o sin él. La NOR la conviertes gratis con nuestro programa.
+@@ aab5ff3dd0
+<svg class="i"><use href="#i-cart"/></svg>Comprar con regulador de 1,8 V
+@@ f60a2e7b17
+<svg class="i"><use href="#i-cart"/></svg>Comprar sin regulador
+@@ aeec628ea6
+<svg class="i"><use href="#i-check"/></svg>Con o sin regulador de 1,8 V
+@@ 2ffda553f1
+El PMIC del Realtek, el cuadradito al lado del chip, entrega 3,3 V y 0,9 V. El Nuvoton usa 0,9 V y 1,8 V. La interposer toma los 3,3 V de un pin del Realtek y los lleva al pin 1 del regulador U1 (ya soldado en la versión con regulador). El pin 2 es GND, el pin 3 (EN) recibe los 0,9 V, y la salida de 1,8 V alimenta el chip nuevo. Sin sacar cables del PMIC del CXD y sin sobrecargar ese circuito.
+@@ 8554f34bcd
+Regulador de 1,8 V: con o sin
+@@ c74e6c7b5d
+El U1 es un TI TLV71318 en SOT-23-5. Aprovecha los 3,3 V que ya existen en el punto del Realtek y entrega los 1,8 V del MN864739. Elige la versión con él ya soldado o la versión sin él, si prefieres soldar el tuyo.
+@@ 9a07b2d48f
+La pieza directo con nosotros, el programa gratis
+@@ cc8df004f7
+Mira el precio <small>en Shopee</small>
+@@ 4a2bf5b0a1
+Venta en Shopee (Brasil), en dos versiones.
+@@ 5bb5f78775
+<svg class="i"><use href="#i-check"/></svg>Con o sin el regulador de 1,8 V; capacitores montados
+@@ 1459883b69
+<svg class="i"><use href="#i-cart"/></svg>Con regulador de 1,8 V
+@@ 8b58733567
+<svg class="i"><use href="#i-cart"/></svg>Sin regulador
+@@ 0a8c61f4b1
+<svg class="i"><use href="#i-check"/></svg>Capacitores montados, sin el regulador de 1,8 V (sueldas el TI TLV71318PDBVR)
+@@ b987a7a433
+Shopee: con regulador de 1,8 V
+@@ b96baad710
+Shopee: sin regulador
+@@ 9b7b3ab18e
+Comprar con regulador de 1,8 V
+@@ e4befff2b2
+Comprar sin regulador
+@@ ccc875f156
+La venta se hace en Shopee, con las reglas y las protecciones de la tienda. Precio, plazo y cambios aparecen en el anuncio.
+@@ a53499d67b
+El sitio está alojado en GitHub Pages. La lista y los archivos de los anuncios vienen de Vercel y Supabase. Como en cualquier sitio, estos servicios reciben tu IP y datos técnicos para entregar el contenido. Shopee, WhatsApp, Instagram y YouTube solo reciben datos si haces clic en sus enlaces.
