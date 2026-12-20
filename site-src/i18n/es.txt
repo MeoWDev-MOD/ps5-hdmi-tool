@@ -745,8 +745,6 @@ Vendemos directo desde Tech MeoW, con pedido mínimo de 50 piezas.
 <svg class="i"><use href="#i-check"/></svg>Portátil, para Windows: solo abrir
 @@ 5a074ea4ca
 PS5 HDMI Tool en GitHub
-@@ f008f440ad
-Comprar por WhatsApp
 @@ 19ad60c825
 ¡Hola! Vengo de la página de PS5 HDMI Tool y quiero comprar la interposer directo con ustedes (pedido mínimo de 50 piezas).
 @@ fa026e0522
@@ -803,10 +801,6 @@ Venta en Shopee (Brasil), en dos versiones.
 <svg class="i"><use href="#i-cart"/></svg>Sin regulador
 @@ 0a8c61f4b1
 <svg class="i"><use href="#i-check"/></svg>Capacitores montados, sin el regulador de 1,8 V (sueldas el TI TLV71318PDBVR)
-@@ b987a7a433
-Shopee: con regulador de 1,8 V
-@@ b96baad710
-Shopee: sin regulador
 @@ 9b7b3ab18e
 Comprar con regulador de 1,8 V
 @@ e4befff2b2
@@ -815,3 +809,5 @@ Comprar sin regulador
 La venta se hace en Shopee, con las reglas y las protecciones de la tienda. Precio, plazo y cambios aparecen en el anuncio.
 @@ a53499d67b
 El sitio está alojado en GitHub Pages. La lista y los archivos de los anuncios vienen de Vercel y Supabase. Como en cualquier sitio, estos servicios reciben tu IP y datos técnicos para entregar el contenido. Shopee, WhatsApp, Instagram y YouTube solo reciben datos si haces clic en sus enlaces.
+@@ 8b98fa5c5a
+<svg class="i"><use href="#i-cart"/></svg>Comprar por WhatsApp

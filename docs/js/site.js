@@ -30,9 +30,16 @@ startShader($("fxBg"), isDark).start();
 initPageFx(new URL("../img/logo-gato-tech-meow.webp", import.meta.url).href); // vale também nas páginas de en/, es/ e ru/
 initFx();
 
-// Barra de compra no celular: aparece quando os botões principais saem da tela.
+// Barra de compra no celular: aparece quando os botões principais saem da tela
+// e some durante a montagem em 3D, para o texto de cada passo ter a tela livre.
 const barra = $("mDl");
-if (barra) new IntersectionObserver(([e]) => barra.classList.toggle("on", !e.isIntersecting && e.boundingClientRect.top < 0)).observe(document.querySelector(".hero .cta"));
+if (barra) {
+  let passou = false, naMontagem = false;
+  const mostra = () => barra.classList.toggle("on", passou && !naMontagem);
+  new IntersectionObserver(([e]) => { passou = !e.isIntersecting && e.boundingClientRect.top < 0; mostra(); }).observe(document.querySelector(".hero .cta"));
+  const montagem = $("montagem");
+  if (montagem) new IntersectionObserver(([e]) => { naMontagem = e.isIntersecting; mostra(); }, { rootMargin: "-45% 0px -45% 0px" }).observe(montagem);
+}
 
 // ---------- 3D ----------
 let modulo3d = null;

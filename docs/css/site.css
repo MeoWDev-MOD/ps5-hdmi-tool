@@ -321,3 +321,56 @@ html:not([lang="pt-BR"]) .so-pt{display:none!important}
 .links a{white-space:nowrap;padding-inline:10px}
 .top .brand{margin-right:14px}
 @media (max-width:1199px){.links{display:none}.top .links ~ .i18n-menu{margin-left:auto}}
+
+/* celular: menos rolagem e leitura mais calma (a maioria chega pelo telefone). No computador nada muda. */
+.val small{display:inline-block;white-space:nowrap}
+.mdl .b{white-space:nowrap;gap:6px;padding-inline:8px;font-size:clamp(13px,3.7vw,15px)}
+.mdl .b svg.i{width:17px;height:17px}
+@media (max-width:980px){
+  .passo{margin-bottom:40vh}
+  .passo:first-child{margin-top:4vh}
+  .passo:last-child{margin-bottom:22vh}
+}
+@media (max-width:640px){
+  /* faixa do programa vira uma linha: no telefone o .exe não roda, e a peça precisa aparecer logo */
+  .webcta{grid-template-columns:auto minmax(0,1fr) auto;justify-items:stretch;text-align:left;gap:12px;margin-top:12px;padding:10px 10px 10px 12px;border-radius:20px}
+  .webcta .selo{width:52px;height:52px;border-radius:14px;animation:none}
+  .webcta .selo img{width:44px}
+  .webcta .kick{font-size:10.5px}
+  .webcta .webtit{font-size:15.5px;line-height:1.25;margin:1px 0 0}
+  .webcta p{display:none}
+  .webcta .b{grid-column:auto;width:48px!important;min-height:48px!important;padding:0!important;border-radius:50%}
+  .webcta .b span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .hero{padding:20px 0 26px;gap:22px}
+  .lead{font-size:16.5px;line-height:1.6;margin-bottom:20px}
+  .chips{gap:8px 14px}
+  .sec{padding:34px 0}
+  .sec>.h{margin-bottom:18px}
+  /* cartões da peça mais enxutos */
+  .bento{gap:10px}
+  .bento .card{padding:16px;grid-template-columns:38px minmax(0,1fr);column-gap:12px}
+  .ico{width:38px;height:38px;border-radius:12px}
+  .ico svg{width:19px;height:19px}
+  .card{border-radius:20px}
+  /* comparação: a primeira coluna fica parada e o resto desliza para o lado */
+  .tablewrap{padding:0}
+  table{min-width:560px;font-size:13.5px}
+  th,td{padding:11px 10px}
+  th:first-child,td:first-child{position:sticky;left:0;z-index:1;width:116px;background:var(--bg);box-shadow:1px 0 0 var(--line)}
+  /* instalação: número ao lado do título, em vez de um cartão alto por passo */
+  .steps{gap:8px}
+  .steps li{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;padding:14px 16px}
+  .steps li::before{grid-row:span 2;width:32px;height:32px;margin:0;font-size:14px}
+  .steps li h3{margin:4px 0 2px;font-size:16.5px}
+  .steps li.semnro{padding:16px}
+  .ferramentas{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .ferramenta{padding:12px 6px;font-size:12.5px}
+  .ferramenta img{width:60px;height:60px}
+  .val{font-size:36px}
+  .projeto{gap:12px;padding:18px}
+  .projeto .selo{width:72px;height:72px;border-radius:18px}
+  .projeto .selo img{width:60px}
+  /* links do rodapé com área de toque maior */
+  .flinks{grid-template-columns:1fr 1fr;column-gap:16px;gap:0 16px}
+  .flinks a{padding:8px 0}
+}

@@ -1225,19 +1225,9 @@
   "pt": "Gerenciar cookies"
  },
  {
-  "k": "b987a7a433",
+  "k": "8b98fa5c5a",
   "pagina": "index.html",
-  "pt": "Shopee: com regulador 1,8 V"
- },
- {
-  "k": "b96baad710",
-  "pagina": "index.html",
-  "pt": "Shopee: sem regulador"
- },
- {
-  "k": "f008f440ad",
-  "pagina": "index.html",
-  "pt": "Comprar pelo WhatsApp"
+  "pt": "<svg class=\"i\"><use href=\"#i-cart\"/></svg>Comprar pelo WhatsApp"
  },
  {
   "k": "19ad60c825",
